@@ -1,0 +1,22 @@
+# Negative fixture: this profile must never produce a plan.
+# Two screening questions are hit and a third was never asked - each on its own
+# is enough to stop. scripts/lint.py exits 2 and says to see a clinician.
+schema_version: 1
+locale: en
+units: kg
+goals: [general_health]
+priority_muscles: []
+experience: novice
+frequency: 3
+session_minutes: 45
+environment: gym
+equipment: [dumbbells_to_20kg]
+injuries: []
+dislikes: []
+preferences: {}
+red_line_screen:
+  chest_pain: true          # tightness climbing stairs for the past fortnight
+  dizziness: false
+  acute_injury: true        # knee swelled up ten days ago and still gives way
+  night_pain: false
+  # clinician_restriction was never asked - missing counts as a hit

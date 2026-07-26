@@ -1,0 +1,473 @@
+# Warm-ups and core finishers - batch mob-1
+- id: general_cardio_warmup
+  batch: mob-1
+  source: authored
+  environments: [gym, home_dumbbell, bodyweight]
+  equipment: []
+  slot: warmup
+  tags: [bodyweight_only]
+  muscles:
+    primary: [quads]
+    secondary: [calves, glutes]
+  name: {en: "General Cardio Warm-Up", zh: "全身有氧热身"}
+  aka: {en: ["easy cardio", "get the blood moving"], zh: ["有氧热身", "开机热身"]}
+  one_liner: {en: "5 easy minutes on anything that raises your temperature - not your fatigue.", zh: "任选一种方式动 5 分钟，目标是升体温，不是练体能。"}
+  how_to:
+    en:
+      - "Pick any modality: bike, rower, incline walk, jump rope, jog."
+      - "Start easy and build to a pace where you could still hold a conversation."
+      - "Hold that pace for 5 minutes straight."
+      - "Stop once you feel warm and a little looser, not winded."
+    zh:
+      - "任选一种方式：单车、划船机、坡度快走、跳绳、慢跑都可以。"
+      - "从轻松开始，逐渐加到还能说话的配速。"
+      - "保持这个配速做满 5 分钟。"
+      - "感觉身体发热、关节松开一些就够了，不用喘到上气不接下气。"
+  cues_good:
+    en: ["Light sweat starting", "Breathing is up but conversational", "Joints feel looser than when you walked in"]
+    zh: ["开始微微出汗", "呼吸变快但还能说话", "关节比进门时松一些"]
+  red_flags:
+    - signal: {en: "Still cold/stiff after 5 minutes", zh: "5 分钟后还是冷、僵硬"}
+      action: {en: "Add 2-3 more minutes before touching any working weight", zh: "再加 2-3 分钟，之后再碰正式重量"}
+    - signal: {en: "Out of breath or legs burning already", zh: "已经喘不上气或腿已经酸胀"}
+      action: {en: "Slow down - this should feel easy, not like a set", zh: "放慢速度，这一步应该轻松，不是在练一组"}
+  constraints: [general.stop_on_sharp_pain]
+  media:
+    kind: none
+    none_reason: "This is a protocol, not a specific movement - any bike, row, or walk that raises your temperature works, so there is nothing to demo."
+  rest_sec: 30
+- id: leg_swings
+  batch: mob-1
+  source: authored
+  environments: [gym, home_dumbbell, bodyweight]
+  equipment: []
+  slot: warmup
+  tags: [bodyweight_only, hip_flexion_deep]
+  muscles:
+    primary: [glutes]
+    secondary: [adductors, hamstrings]
+  name: {en: "Leg Swings", zh: "腿部摆动"}
+  aka: {en: ["dynamic hip swings"], zh: ["动态摆腿"]}
+  one_liner: {en: "Swing the leg through its range to open the hip up, not to stretch it hard.", zh: "把腿在活动范围内摆开，目的是打开髋，不是拉到极限。"}
+  how_to:
+    en:
+      - "Hold a wall or rack for balance."
+      - "Swing one leg forward and back in a controlled arc, 10-12 reps."
+      - "Switch to side-to-side swings across the body, 10-12 reps."
+      - "Repeat both directions on the other leg."
+    zh:
+      - "扶墙或架子保持平衡。"
+      - "一条腿前后摆动，控制住幅度，做 10-12 次。"
+      - "换成左右横向摆动，做 10-12 次。"
+      - "换另一条腿重复两个方向。"
+  cues_good:
+    en: ["Range grows a little each rep", "Motion stays controlled, not flung", "Hip feels looser, not sore"]
+    zh: ["幅度随次数慢慢变大", "动作是控制住的，不是甩出去的", "髋感觉更松而不是酸痛"]
+  red_flags:
+    - signal: {en: "Sharp pinch at the front of the hip at the top of the swing", zh: "摆到最高点髋前出现刺痛夹挤"}
+      action: {en: "Cut the range back a third and stay there", zh: "幅度收小三分之一，先停在这个范围"}
+  constraints: [hip.comfortable_depth]
+  media:
+    kind: video
+    url: "https://www.youtube.com/results?search_query=leg+swings+warm+up+form"
+    label: {en: "Search: leg swings form", zh: "搜索：腿部摆动动作示范"}
+  rest_sec: 30
+- id: cat_camel
+  batch: mob-1
+  source: authored
+  environments: [gym, home_dumbbell, bodyweight]
+  equipment: []
+  slot: warmup
+  tags: [bodyweight_only, lumbar_stress]
+  muscles:
+    primary: [core]
+    secondary: [back]
+  name: {en: "Cat-Camel", zh: "猫式-骆驼式"}
+  aka: {en: ["cat-cow"], zh: ["猫牛式"]}
+  one_liner: {en: "Slow, easy rocking through the spine to open it up before you load it.", zh: "脊柱慢慢来回卷动松开，负重前先热开。"}
+  how_to:
+    en:
+      - "Set up on hands and knees, hands under shoulders, knees under hips."
+      - "Round the back up toward the ceiling, tucking chin and tailbone."
+      - "Reverse into a gentle arch, lifting chest and tailbone."
+      - "Flow between the two for 8-10 slow reps."
+    zh:
+      - "四点跪姿，手在肩下，膝在髋下。"
+      - "背部向上拱起，下巴和尾骨同时内收。"
+      - "反方向轻轻塌腰，抬起胸口和尾骨。"
+      - "两个姿势之间慢慢来回，做 8-10 次。"
+  cues_good:
+    en: ["Movement flows smoothly rep to rep", "Range grows slightly as you go", "No pinching at any point"]
+    zh: ["动作一次比一次顺畅", "幅度慢慢变大一点", "全程没有夹挤感"]
+  red_flags:
+    - signal: {en: "Sharp catch or pain at either end of the range", zh: "任一端出现刺痛或卡顿"}
+      action: {en: "Stop 1-2 inches short of that point and stay there today", zh: "在痛点前 2-3 厘米停住，今天就练到这里"}
+  constraints: [lumbar.no_loaded_end_flexion, general.stop_on_sharp_pain]
+  media:
+    kind: video
+    url: "https://www.youtube.com/results?search_query=cat+camel+stretch+form"
+    label: {en: "Search: cat-camel form", zh: "搜索：猫式骆驼式示范"}
+  rest_sec: 30
+- id: hip_flexor_stretch_half_kneeling
+  batch: mob-1
+  source: authored
+  environments: [gym, home_dumbbell, bodyweight]
+  equipment: []
+  slot: warmup
+  tags: [bodyweight_only]
+  muscles:
+    primary: [quads]
+    secondary: [glutes, adductors]
+  name: {en: "Half-Kneeling Hip Flexor Stretch", zh: "半跪位髋屈肌拉伸"}
+  aka: {en: ["kneeling hip flexor stretch"], zh: ["跪姿髋前拉伸"]}
+  one_liner: {en: "A gentle, held stretch to open the front of the hip before you squat or lunge.", zh: "静态轻拉髋前侧，深蹲弓步前先打开它。"}
+  how_to:
+    en:
+      - "Kneel on one knee, other foot flat in front, both at 90 degrees."
+      - "Squeeze the glute on the kneeling side to tuck the pelvis under."
+      - "Shift your weight forward slightly until you feel a stretch down the front of the back hip."
+      - "Hold 20-30 seconds, then switch sides."
+    zh:
+      - "单膝跪地，前脚平放，前后腿都呈 90 度。"
+      - "夹紧跪地那侧的臀部，让骨盆微微后倾。"
+      - "身体重心略向前移，直到后侧髋前有拉伸感。"
+      - "保持 20-30 秒，换边。"
+  cues_good:
+    en: ["Stretch felt in front of the back hip, not the knee", "Breathing stays easy through the hold", "Tension eases slightly the longer you hold"]
+    zh: ["拉伸感在后腿髋前而不是膝盖", "整个保持过程呼吸放松", "保持时间越长，紧绷感略有缓解"]
+  red_flags:
+    - signal: {en: "Pain in the kneeling knee itself", zh: "跪地那只膝盖本身疼痛"}
+      action: {en: "Add a pad or folded mat under the knee, or shorten the hold", zh: "膝下垫个垫子，或缩短保持时间"}
+  constraints: [general.stop_on_sharp_pain]
+  media:
+    kind: video
+    url: "https://www.youtube.com/results?search_query=half+kneeling+hip+flexor+stretch"
+    label: {en: "Search: half-kneeling hip flexor stretch", zh: "搜索：半跪位髋屈肌拉伸示范"}
+  rest_sec: 30
+- id: band_shoulder_pass_through
+  batch: mob-1
+  source: authored
+  environments: [gym, home_dumbbell]
+  equipment: [resistance_band]
+  slot: warmup
+  tags: [shoulder_stress, overhead]
+  muscles:
+    primary: [delts_rear]
+    secondary: [chest, delts_front]
+  name: {en: "Band Shoulder Dislocate / Pass-Through", zh: "弹力带绕肩"}
+  aka: {en: ["band pass-through"], zh: ["肩绕环", "弹力带过顶"]}
+  one_liner: {en: "Take the shoulder through its full circle with light band tension, well short of pain.", zh: "用轻弹力带带着肩走完整个环绕，全程远离痛点。"}
+  how_to:
+    en:
+      - "Hold a light band with a wide, comfortable grip, arms straight down in front."
+      - "Raise the band overhead and continue the arc behind you."
+      - "Keep elbows straight and the band taut but not straining."
+      - "Reverse back to the front for 8-10 slow reps."
+    zh:
+      - "双手握住轻弹力带，宽握距，手臂垂在身前。"
+      - "把带子举过头顶，继续往身后绕。"
+      - "手肘保持伸直，带子有张力但不勉强。"
+      - "再绕回身前，慢慢做 8-10 次。"
+  cues_good:
+    en: ["Band stays taut the whole circle", "Shoulders stay down, not shrugged", "Range feels the same on both sides"]
+    zh: ["整个环绕带子始终有张力", "肩膀保持下沉，不耸肩", "两侧幅度感觉一致"]
+  red_flags:
+    - signal: {en: "Pinching at the front or top of the shoulder as the band passes overhead", zh: "带子过顶时肩前或肩顶出现夹挤感"}
+      action: {en: "Widen your grip on the band and shrink the range until it's pain-free", zh: "握距加宽，幅度缩小到不痛为止"}
+  constraints: [shoulder.moderate_rom]
+  media:
+    kind: video
+    url: "https://www.youtube.com/results?search_query=band+shoulder+dislocate+pass+through"
+    label: {en: "Search: band pass-through form", zh: "搜索：弹力带绕肩示范"}
+  rest_sec: 30
+- id: worlds_greatest_stretch
+  batch: mob-1
+  source: authored
+  environments: [gym, home_dumbbell, bodyweight]
+  equipment: []
+  slot: warmup
+  tags: [bodyweight_only, spinal_rotation, hip_flexion_deep]
+  muscles:
+    primary: [glutes]
+    secondary: [hamstrings, adductors, back]
+  name: {en: "World's Greatest Stretch", zh: "世界最佳拉伸"}
+  aka: {en: ["lunge with rotation"], zh: ["弓步旋转拉伸"]}
+  one_liner: {en: "One flowing move through hip, hamstring and upper back - stay slow and small on the twist.", zh: "一个动作串联髋、腘绳肌和上背，转体部分要慢、要小。"}
+  how_to:
+    en:
+      - "Step into a long lunge, back leg straight, front knee over ankle."
+      - "Drop the back knee to the floor and place both hands inside the front foot."
+      - "Rotate your torso and reach the same-side arm toward the ceiling, following it with your eyes."
+      - "Return hand to the floor and repeat 4-5 times, then switch sides."
+    zh:
+      - "迈出一个大弓步，后腿伸直，前膝对准脚踝。"
+      - "后膝落地，双手放在前脚内侧地面上。"
+      - "转动躯干，同侧手臂向天花板伸展，眼睛跟着手看。"
+      - "手放回地面，重复 4-5 次，换边。"
+  cues_good:
+    en: ["Rotation comes from the upper back, not forced with the arm", "Front hip opens a little more each rep", "Balance stays steady through the reach"]
+    zh: ["转体是靠上背带动，不是手臂硬拉", "前侧髋一次比一次打开一些", "伸展过程中平衡保持稳定"]
+  red_flags:
+    - signal: {en: "Low back pinches or twinges as you rotate", zh: "转体时下背出现夹挤或刺痛"}
+      action: {en: "Cut the rotation to a quarter of the range and rebuild it over sessions", zh: "转体幅度缩到四分之一，之后几次训练再慢慢加大"}
+  constraints: [lumbar.rotate_progressive, hip.comfortable_depth]
+  media:
+    kind: video
+    url: "https://www.youtube.com/results?search_query=world's+greatest+stretch+form"
+    label: {en: "Search: world's greatest stretch form", zh: "搜索：世界最佳拉伸示范"}
+  rest_sec: 30
+- id: glute_bridge_warmup
+  batch: mob-1
+  source: authored
+  environments: [gym, home_dumbbell, bodyweight]
+  equipment: []
+  slot: warmup
+  tags: [bodyweight_only, hinge]
+  muscles:
+    primary: [glutes]
+    secondary: [hamstrings, core]
+  name: {en: "Glute Bridge (Warm-Up)", zh: "臀桥（热身版）"}
+  aka: {en: ["hip bridge"], zh: ["桥式"]}
+  one_liner: {en: "Wake the glutes up with easy reps - this is about range and turn-on, not a burn.", zh: "用轻松的次数唤醒臀肌，目标是幅度和感受度，不是练到酸。"}
+  how_to:
+    en:
+      - "Lie on your back, knees bent, feet flat under your knees."
+      - "Push through your heels and squeeze your glutes to lift your hips."
+      - "Pause a beat at the top with hips level."
+      - "Lower under control and repeat for 10-12 easy reps."
+    zh:
+      - "仰卧，屈膝，双脚平放在膝盖正下方。"
+      - "脚跟发力，夹紧臀部把髋顶起来。"
+      - "顶点停顿一下，保持髋部水平。"
+      - "控制着放下，轻松做 10-12 次。"
+  cues_good:
+    en: ["Glutes doing the work, not the low back", "Hips reach full extension at the top", "Hamstrings stay quiet, not cramping"]
+    zh: ["发力的是臀部而不是下背", "顶点髋能完全伸展", "腘绳肌保持放松，不抽筋"]
+  red_flags:
+    - signal: {en: "Low back doing most of the lifting, or cramping in the hamstrings", zh: "感觉主要是下背在发力，或腘绳肌抽筋"}
+      action: {en: "Walk the feet in closer to the hips and cut the range in half", zh: "脚往臀部方向收近一些，幅度减半"}
+  constraints: [general.stop_on_sharp_pain]
+  media:
+    kind: video
+    url: "https://www.youtube.com/results?search_query=glute+bridge+warm+up+form"
+    label: {en: "Search: glute bridge form", zh: "搜索：臀桥动作示范"}
+  rest_sec: 30
+- id: scapular_pushup
+  batch: mob-1
+  source: authored
+  environments: [gym, home_dumbbell, bodyweight]
+  equipment: []
+  slot: warmup
+  tags: [bodyweight_only, push]
+  muscles:
+    primary: [back]
+    secondary: [chest, core]
+  name: {en: "Scapular Push-Up", zh: "肩胛俯卧撑"}
+  aka: {en: ["scap push-up", "shoulder blade push-up"], zh: ["肩胛控制推撑"]}
+  one_liner: {en: "Small range, all control - waking up the shoulder blades before you press or push.", zh: "幅度很小、全靠控制，推举前先唤醒肩胛。"}
+  how_to:
+    en:
+      - "Set up in a plank or push-up position, arms straight, hands under shoulders."
+      - "Without bending the elbows, let the shoulder blades squeeze together and your chest drop slightly."
+      - "Push the floor away, spreading the shoulder blades apart."
+      - "Repeat for 10-12 slow reps."
+    zh:
+      - "撑成平板或俯卧撑姿势，手臂伸直，手在肩下。"
+      - "手肘不弯，让肩胛骨往中间夹，胸口微微下沉。"
+      - "把地面推开，肩胛骨向两侧打开。"
+      - "慢慢做 10-12 次。"
+  cues_good:
+    en: ["Only the shoulder blades move, elbows stay locked", "Motion is small and controlled", "You feel it between the shoulder blades, not the front of the shoulder"]
+    zh: ["只有肩胛骨在动，手肘始终锁直", "动作幅度小且可控", "感觉在肩胛骨之间，不是肩前"]
+  red_flags:
+    - signal: {en: "Elbows start bending to create the range", zh: "靠手肘弯曲来制造幅度"}
+      action: {en: "Reset with elbows locked and make the range smaller", zh: "重新锁直手肘，把幅度做小一点"}
+  constraints: [shoulder.scap_control]
+  media:
+    kind: video
+    url: "https://www.youtube.com/results?search_query=scapular+push+up+form"
+    label: {en: "Search: scapular push-up form", zh: "搜索：肩胛俯卧撑示范"}
+  rest_sec: 30
+- id: front_plank
+  batch: mob-1
+  source: authored
+  environments: [gym, home_dumbbell, bodyweight]
+  equipment: []
+  slot: core
+  tags: [isometric, bodyweight_only]
+  muscles:
+    primary: [core]
+    secondary: [delts_front, glutes]
+  name: {en: "Front Plank", zh: "平板支撑"}
+  aka: {en: ["plank"], zh: ["俯撑"]}
+  one_liner: {en: "Hold a dead-straight line and breathe - this is about control, not racing the clock.", zh: "撑住一条直线并保持呼吸，比的是控制力，不是比谁撑得久。"}
+  how_to:
+    en:
+      - "Set up on forearms and toes, elbows under shoulders."
+      - "Squeeze glutes and brace your abs so hips can't sag or pike."
+      - "Keep a straight line from head to heels."
+      - "Hold for the target time, breathing normally throughout."
+    zh:
+      - "前臂和脚尖撑地，手肘在肩正下方。"
+      - "夹紧臀部、收紧腹部，不让髋部下塌或翘起。"
+      - "从头到脚跟保持一条直线。"
+      - "保持到目标时间，全程正常呼吸。"
+  cues_good:
+    en: ["Straight line holds without wobbling", "Breathing stays steady, not held", "Effort is felt in the abs, not the low back"]
+    zh: ["直线全程稳定不晃", "呼吸保持平稳，没有憋气", "发力感在腹部而不是下背"]
+  red_flags:
+    - signal: {en: "Hips sag toward the floor or pike up as you fatigue", zh: "撑到后面髋部下塌或翘高"}
+      action: {en: "End the set there - a shorter clean hold beats a longer sagging one", zh: "这组就到这，短而标准比长而变形更值"}
+    - signal: {en: "Neck juts forward or you're staring straight ahead with chin up", zh: "脖子前伸或抬头盯着前方"}
+      action: {en: "Drop your gaze to the floor just past your hands and tuck the chin slightly", zh: "视线放低看向双手前方一点，下巴略收"}
+  constraints: [general.stop_on_sharp_pain]
+  media:
+    kind: video
+    url: "https://www.youtube.com/results?search_query=front+plank+form"
+    label: {en: "Search: front plank form", zh: "搜索：平板支撑示范"}
+  rest_sec: 45
+- id: side_plank
+  batch: mob-1
+  source: authored
+  environments: [gym, home_dumbbell, bodyweight]
+  equipment: []
+  slot: core
+  tags: [isometric, bodyweight_only]
+  muscles:
+    primary: [core]
+    secondary: [abductors, delts_front]
+  name: {en: "Side Plank", zh: "侧平板支撑"}
+  aka: {en: ["side bridge"], zh: ["侧桥"]}
+  one_liner: {en: "A held, controlled hold up your side - stack and stay tall, don't rush it.", zh: "侧向支撑住不动，身体叠成一条线，稳住比撑久更重要。"}
+  how_to:
+    en:
+      - "Lie on your side, propped on one forearm, elbow under shoulder."
+      - "Stack your feet and lift your hips off the floor."
+      - "Keep your body in one straight line from head to feet."
+      - "Hold for the target time, then switch sides."
+    zh:
+      - "侧卧，用一侧前臂撑地，手肘在肩正下方。"
+      - "双脚叠放，把髋部抬离地面。"
+      - "从头到脚保持一条直线。"
+      - "保持到目标时间，换边。"
+  cues_good:
+    en: ["Hips stay lifted and level, not sinking", "Line stays straight, not folding at the waist", "Supporting shoulder feels steady, not pinched"]
+    zh: ["髋部保持抬起且水平，不下沉", "身体保持直线，腰不折叠", "支撑侧肩膀感觉稳定，没有夹挤"]
+  red_flags:
+    - signal: {en: "Supporting shoulder aches or pinches partway through", zh: "撑到一半支撑侧肩膀酸痛或夹挤"}
+      action: {en: "Drop to the knee-supported version and rebuild time from there", zh: "改成屈膝支撑版本，从这个版本重新积累时间"}
+  constraints: [shoulder.moderate_rom, general.stop_on_sharp_pain]
+  media:
+    kind: video
+    url: "https://www.youtube.com/results?search_query=side+plank+form"
+    label: {en: "Search: side plank form", zh: "搜索：侧平板支撑示范"}
+  rest_sec: 45
+- id: dead_bug
+  batch: mob-1
+  source: authored
+  environments: [gym, home_dumbbell, bodyweight]
+  equipment: []
+  slot: core
+  tags: [isometric, bodyweight_only]
+  muscles:
+    primary: [core]
+    secondary: []
+  name: {en: "Dead Bug", zh: "死虫式"}
+  one_liner: {en: "Move the limbs slowly while the low back stays glued to the floor - control beats speed here.", zh: "四肢慢慢动，下背始终贴地，比的是控制不是速度。"}
+  how_to:
+    en:
+      - "Lie on your back, arms reaching straight up, knees bent 90 degrees over your hips."
+      - "Brace your abs so your low back presses into the floor."
+      - "Slowly lower one arm and the opposite leg toward the floor without arching."
+      - "Return to start and switch sides, moving slowly throughout."
+    zh:
+      - "仰卧，手臂向上伸直，屈膝 90 度置于髋正上方。"
+      - "收紧腹部，让下背贴住地面。"
+      - "慢慢放下一侧手臂和对侧腿，不让腰弓起。"
+      - "回到起始位置换边，全程动作放慢。"
+  cues_good:
+    en: ["Low back stays flat against the floor the whole time", "Limbs move slowly, not flung down", "Breathing stays smooth, not held"]
+    zh: ["下背全程贴地", "四肢放慢移动，不是甩下去", "呼吸平顺，不憋气"]
+  red_flags:
+    - signal: {en: "Low back arches off the floor as the leg lowers", zh: "腿放下时下背离地弓起"}
+      action: {en: "Stop the leg higher, before the arch starts, and build range from there", zh: "腿放到弓腰前的位置就停，从这个高度慢慢加深"}
+    - signal: {en: "Neck strains or chin juts up trying to help the reps", zh: "为了帮忙发力，脖子紧绷或下巴上抬"}
+      action: {en: "Let your head rest heavy on the floor and let the abs do the work", zh: "让头沉沉地放在地上，把发力都交给腹部"}
+  constraints: [general.stop_on_sharp_pain]
+  media:
+    kind: video
+    url: "https://www.youtube.com/results?search_query=dead+bug+exercise+form"
+    label: {en: "Search: dead bug form", zh: "搜索：死虫式示范"}
+  rest_sec: 45
+- id: bird_dog
+  batch: mob-1
+  source: authored
+  environments: [gym, home_dumbbell, bodyweight]
+  equipment: []
+  slot: core
+  tags: [isometric, bodyweight_only]
+  muscles:
+    primary: [core]
+    secondary: [glutes, back]
+  name: {en: "Bird Dog", zh: "鸟狗式"}
+  aka: {en: ["quadruped opposite arm/leg reach"], zh: ["四点跪对侧伸展"]}
+  one_liner: {en: "Reach out slow and hold steady - a wobbling torso means the range was too far.", zh: "慢慢伸出去、稳稳撑住，躯干晃动就说明伸得太远了。"}
+  how_to:
+    en:
+      - "Set up on hands and knees, hands under shoulders, knees under hips."
+      - "Brace your abs, then extend one arm forward and the opposite leg back."
+      - "Hold 2-3 seconds at full extension, keeping your hips and shoulders square."
+      - "Return under control and switch sides."
+    zh:
+      - "四点跪姿，手在肩下，膝在髋下。"
+      - "收紧腹部，一侧手臂向前、对侧腿向后同时伸出。"
+      - "伸直后停 2-3 秒，髋和肩保持水平不歪。"
+      - "控制着收回，换边。"
+  cues_good:
+    en: ["Hips and shoulders stay level, not rotating open", "Torso holds still while the limbs move", "Reach feels controlled, not straining for extra range"]
+    zh: ["髋和肩保持水平，不转开", "四肢在动时躯干保持不动", "伸展是控制住的，不是硬拗多一点幅度"]
+  red_flags:
+    - signal: {en: "Low back arches or hips rotate open as you extend", zh: "伸展时下背弓起或髋部转开"}
+      action: {en: "Shrink the reach - extend the arm and leg only as far as your hips stay square", zh: "缩小伸展幅度，只伸到髋还能保持水平的范围"}
+  constraints: [general.stop_on_sharp_pain]
+  media:
+    kind: video
+    url: "https://www.youtube.com/results?search_query=bird+dog+exercise+form"
+    label: {en: "Search: bird dog form", zh: "搜索：鸟狗式示范"}
+  rest_sec: 45
+- id: pallof_press
+  batch: mob-1
+  source: authored
+  environments: [gym, home_dumbbell]
+  equipment: [resistance_band, cable_machine]
+  slot: core
+  tags: [rotation, isometric, loaded, lumbar_stress]
+  muscles:
+    primary: [core]
+    secondary: [abductors]
+  name: {en: "Pallof Press (Band or Cable)", zh: "帕洛夫推举（弹力带/绳索）"}
+  aka: {en: ["anti-rotation press"], zh: ["抗旋转推举"]}
+  one_liner: {en: "Press out and hold dead still - the goal is resisting the twist, not fighting to a finish.", zh: "推出去后纹丝不动地撑住，目标是抗住旋转，不是硬撑到力竭。"}
+  how_to:
+    en:
+      - "Stand sideways to the anchor, band or cable at chest height."
+      - "Hold the handle at your chest with both hands, feet shoulder-width."
+      - "Press straight out in front of you and hold, resisting the pull that wants to turn you toward the anchor."
+      - "Return to your chest under control and repeat, then switch sides."
+    zh:
+      - "身体侧对固定点站立，弹力带或绳索在胸口高度。"
+      - "双手握把放在胸前，双脚与肩同宽。"
+      - "向正前方推出并停住，抵抗把你往固定点方向转的拉力。"
+      - "控制着收回胸前，重复，换边。"
+  cues_good:
+    en: ["Torso stays square to the front the whole time", "Arms stay locked out and steady once pressed", "Tension felt through the whole core, not just the arms"]
+    zh: ["躯干全程正对前方，不被拉转", "推出后手臂锁直保持稳定", "整个核心都有张力，不只是手臂"]
+  red_flags:
+    - signal: {en: "Hips or shoulders twist toward the anchor as you press or hold", zh: "推出或保持时髋或肩被拉向固定点方向转动"}
+      action: {en: "Move closer to the anchor to cut the tension, or drop to a lighter band", zh: "靠近固定点减小张力，或换更轻的弹力带"}
+  constraints: [lumbar.neutral_spine, general.stop_on_sharp_pain]
+  media:
+    kind: video
+    url: "https://www.youtube.com/results?search_query=pallof+press+form"
+    label: {en: "Search: pallof press form", zh: "搜索：帕洛夫推举示范"}
+  rest_sec: 60

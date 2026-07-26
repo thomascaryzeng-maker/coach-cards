@@ -1,0 +1,223 @@
+# Constraints - reusable movement limits, referenced by exercises and pulled in
+# by contraindications.yaml when a profile carries the matching injury tag.
+#
+# These describe HOW to modify a movement. They are not treatment. Nothing here
+# diagnoses anything or promises a recovery timeline.
+#
+# id convention: <region>.<rule>. contraindications.yaml matches on the region
+# prefix, so keep the prefix accurate.
+
+- id: general.stop_on_sharp_pain
+  severity: absolute
+  short:
+    en: Sharp pain = stop now
+    zh: 刺痛当场停
+  text:
+    en: Dull effort and muscular burn are fine. Sharp, stabbing, electric or
+      radiating pain means stop the set immediately - not finish the reps.
+    zh: 酸胀发力感正常。出现刺痛、电击感或放射痛立即停止这一组，不要做完。
+  why:
+    en: Pushing through sharp pain is how a manageable irritation becomes an
+      injury that costs months.
+    zh: 忍着刺痛做完，是把小刺激拖成长期伤的最快方式。
+
+- id: shoulder.moderate_rom
+  severity: absolute
+  short:
+    en: Keep it in the easy range
+    zh: 只到轻中度感觉
+  text:
+    en: Work only in the range that stays comfortable (roughly 3-6 out of 10
+      sensation). Pinching, catching or clicking means shorten the range or drop
+      the load before the next set.
+    zh: 只在舒适范围内做（大致 3–6/10 的感觉）。出现夹挤、卡顿或弹响，下一组先缩小幅度或减重。
+  why:
+    en: An irritated shoulder rarely complains during the set - it complains that
+      night. Staying inside the quiet range is what keeps you training weekly.
+    zh: 肩不舒服往往当场不叫，晚上才叫。留在不吵的幅度里，才能周周都练。
+
+- id: shoulder.no_bottom_range
+  severity: absolute
+  short:
+    en: Do not bottom out presses
+    zh: 推类不放到底
+  text:
+    en: On bench and shoulder press variations, stop short of the deepest
+      position. Leave a hand's width rather than letting the bar or handles
+      touch down.
+    zh: 卧推、肩推类动作不要放到最低点，留一掌左右的余量，不要让杠铃或握把碰到底。
+  why:
+    en: The very bottom of a press is where the shoulder is most stretched and
+      least able to protect itself.
+    zh: 推类最底端是肩最被拉开、最没有保护能力的位置。
+
+- id: shoulder.no_overhead_barbell
+  severity: absolute
+  short:
+    en: No barbell overhead, no behind-the-neck
+    zh: 不做杠铃过顶与颈后动作
+  text:
+    en: Skip barbell overhead press, behind-the-neck press and behind-the-neck
+      pulldowns. Use dumbbells or a neutral-grip machine, which let the shoulder
+      find its own path.
+    zh: 不做杠铃过顶推举、颈后推举与颈后下拉。改用哑铃或中立握器械，让肩自己找路径。
+  why:
+    en: A barbell locks both hands into one fixed path; a sensitive shoulder
+      needs the freedom to rotate out of the pinch.
+    zh: 杠铃把双手锁在固定轨迹上；敏感的肩需要能自己转开、躲过夹挤的自由度。
+
+- id: shoulder.scap_control
+  severity: advisory
+  short:
+    en: Shoulder blades set, then move
+    zh: 先固定肩胛再动
+  text:
+    en: Set the shoulder blades down and back before the first rep and keep them
+      there. If they shrug up to finish a rep, the set is over.
+    zh: 第一次动作前先把肩胛下沉后收并保持。如果靠耸肩才推得动，这组就该结束了。
+  why:
+    en: A shrugging shoulder is a shoulder that has run out of the muscles you
+      meant to train.
+    zh: 耸肩说明目标肌已经没劲，靠代偿在做。
+
+- id: lumbar.neutral_spine
+  severity: absolute
+  short:
+    en: Back stays neutral under load
+    zh: 负重时腰保持中立
+  text:
+    en: Keep the lower back in its natural slight arch whenever there is load on
+      it. The moment it rounds or over-arches to finish a rep, the set is done.
+    zh: 有负重时下背保持自然轻微前凹。一旦为了完成动作而弓起或塌陷，这组就结束。
+  why:
+    en: Load plus a rounding spine is the combination the back tolerates worst.
+    zh: 负重加上腰椎弓起，是腰最不能承受的组合。
+
+- id: lumbar.hip_leads
+  severity: absolute
+  short:
+    en: Hinge from the hips, not the low back
+    zh: 髋带动，不用腰硬折
+  text:
+    en: On hinges, rows and rotations, initiate the movement by pushing the hips
+      back or turning the whole torso. The lower back follows; it never leads.
+    zh: 髋铰链、划船与旋转动作，都从推髋或整个躯干转动发起。腰是跟随，不是发起者。
+  why:
+    en: The hips are built to move through large ranges under load; the lumbar
+      spine is built to stay stable while they do.
+    zh: 髋的构造是负重下大幅度活动，腰的构造是在此过程中保持稳定。
+
+- id: lumbar.no_loaded_end_flexion
+  severity: absolute
+  short:
+    en: No loaded end-range bending
+    zh: 不做负重末端前屈
+  text:
+    en: Avoid loaded, repeated or end-range forward bending - toe touches with
+      weight, weighted sit-ups, deep rounded folds. Mid-range pain-free movement
+      is welcome.
+    zh: 避免负重、反复或到末端的前屈——负重摸脚尖、负重卷腹、深度圆背前折。中段幅度、无痛的活动反而该做。
+  why:
+    en: The end of the bending range under load is where the disc sees the
+      highest bending stress.
+    zh: 负重下屈曲到末端时，椎间盘承受的弯曲应力最高。
+
+- id: lumbar.rotate_progressive
+  severity: advisory
+  short:
+    en: Build rotation range gradually
+    zh: 旋转由小到大
+  text:
+    en: Start rotational work at a small range and low speed, and only widen it
+      once the smaller range is comfortable. Never open the session at full
+      twist.
+    zh: 旋转类动作从小幅度、慢速度开始，小幅度做着舒服了再加大。开场不做全幅扭转。
+  why:
+    en: Rotational strains almost always happen on the first hard turn, not the
+      twentieth.
+    zh: 旋转拉伤几乎都发生在第一个大力转身，而不是第二十个。
+
+- id: knee.pain_free_range
+  severity: absolute
+  short:
+    en: Only the depth that stays quiet
+    zh: 只到不痛的深度
+  text:
+    en: Squat and lunge only as deep as stays pain-free, then build depth over
+      weeks. Front-of-knee ache during or after means less depth or less load
+      next time.
+    zh: 深蹲、弓步只做到不痛的深度，再用几周慢慢加深。过程中或事后膝前酸痛，下次减深度或减重量。
+  why:
+    en: Knee-front pain tracks how much load meets how much bend; you can keep
+      training by adjusting either one.
+    zh: 膝前痛取决于弯曲角度与负荷的组合，调其中任何一个都能继续练。
+
+- id: knee.track_over_toes
+  severity: advisory
+  short:
+    en: Knees track over the toes
+    zh: 膝盖跟着脚尖走
+  text:
+    en: Let the knees travel in line with the feet. If they collapse inward on
+      the way up, drop the load and push the knees out.
+    zh: 膝盖沿脚尖方向移动。起身时膝盖内扣就减重，主动把膝盖向外顶。
+  why:
+    en: Inward collapse concentrates load on the inner knee and usually means the
+      weight is beating you.
+    zh: 内扣会把负荷集中到膝内侧，通常也说明重量已经赢了。
+
+- id: wrist.neutral_grip
+  severity: advisory
+  short:
+    en: Keep the wrist straight
+    zh: 手腕保持中立
+  text:
+    en: Keep a straight line from forearm through the knuckles. If the wrist bends
+      back under load, switch to dumbbells, a neutral grip or wrist wraps.
+    zh: 前臂到指关节保持一条直线。负重下手腕后折就换哑铃、中立握或使用护腕。
+  why:
+    en: A bent, loaded wrist puts the whole set through the smallest joint in the
+      chain.
+    zh: 负重下折着的手腕，等于让整组重量压在链条上最小的关节。
+
+- id: elbow.gradual_progression
+  severity: advisory
+  short:
+    en: Add load slowly at the elbow
+    zh: 肘部负荷慢慢加
+  text:
+    en: With a cranky elbow, hold weights longer at each step and add load in the
+      smallest increment available. Slow lowering is usually better tolerated
+      than heavy lifting.
+    zh: 肘不舒服时，每个重量多停留几次训练，加重用最小档。慢速下放通常比大重量上举更能耐受。
+  why:
+    en: Tendons respond to load, but on a slower clock than muscle does.
+    zh: 肌腱会适应负荷，但速度比肌肉慢得多。
+
+- id: neck.no_forced_range
+  severity: absolute
+  short:
+    en: Never force the neck
+    zh: 颈部不做强迫幅度
+  text:
+    en: Neck stretches and mobility work move to gentle tension only, never into
+      pain, and never with a hand pulling harder at the end.
+    zh: 颈部拉伸与活动只做到轻微紧绷，不进入疼痛，末端不要再用手加力硬拉。
+  why:
+    en: Forced end-range at the neck is the one place where a stretch can leave
+      you worse than you started.
+    zh: 颈椎是少数几个「拉过头会比不拉更糟」的部位。
+
+- id: hip.comfortable_depth
+  severity: advisory
+  short:
+    en: Stop before the hip pinches
+    zh: 髋前夹住就停
+  text:
+    en: If the front of the hip pinches at the bottom of a squat or hinge, stop
+      just above that point and widen the stance or turn the toes out slightly.
+    zh: 深蹲或髋铰链到底时髋前有夹挤感，就停在那个点之上，并把站距加宽、脚尖略外展。
+  why:
+    en: The pinch is a mechanical limit, and grinding through it just makes it
+      angrier.
+    zh: 那是结构性的限制，硬撞只会让它更烦。

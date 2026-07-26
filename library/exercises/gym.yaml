@@ -1,0 +1,583 @@
+- id: barbell_bench_press
+  batch: gym-1
+  source: authored
+  environments: [gym]
+  equipment: [barbell, bench]
+  slot: compound
+  tags: [push, loaded, shoulder_stress]
+  muscles:
+    primary: [chest]
+    secondary: [triceps, delts_front]
+  name: {en: "Barbell Bench Press", zh: "杠铃卧推"}
+  aka: {en: ["bench press", "flat bench"], zh: ["卧推"]}
+  one_liner: {en: "Flat-back press that builds raw pushing strength across the whole chest.", zh: "平躺推起杠铃，是练胸最扎实的力量动作。"}
+  how_to:
+    en:
+      - "Lie on the bench with eyes under the bar, feet flat on the floor."
+      - "Grip just outside shoulder width and unrack the bar over your chest."
+      - "Lower it under control to mid-chest, elbows at about 45 degrees."
+      - "Press back up in a straight line without bouncing off your chest."
+    zh:
+      - "躺上卧推凳，眼睛对准杠铃杆，双脚平踩地面。"
+      - "略比肩宽握杠，把杠铃从架上端出，稳在胸口正上方。"
+      - "有控制地下放到胸口中部，大臂与身体约呈45度。"
+      - "沿直线推回起点，不要用胸口弹一下借力。"
+  cues_good:
+    en: ["Shoulder blades pinched down and back the whole set", "Bar path stays a straight vertical line"]
+    zh: ["整组肩胛下沉后收", "杠铃走一条竖直路径"]
+  red_flags:
+    - signal: {en: "Elbows flare out past 90 degrees and the bar path drifts toward your face", zh: "手肘外展超过90度，杠铃轨迹往脸部偏"}
+      action: {en: "Narrow your grip half an inch and drop one plate until the path straightens out", zh: "握距收窄一指宽，减一片杠铃片直到轨迹走直"}
+    - signal: {en: "Front-of-shoulder pinch as the bar nears your chest", zh: "杠铃靠近胸口时肩前侧有夹挤感"}
+      action: {en: "Stop an inch above your usual bottom depth for the next two sessions", zh: "接下来两次训练把最低点提高一寸，先不放到底"}
+  constraints: [general.stop_on_sharp_pain, shoulder.moderate_rom, shoulder.no_bottom_range]
+  media:
+    kind: video
+    url: "https://www.youtube.com/results?search_query=barbell+bench+press+form"
+    label: {en: "Search: form demos", zh: "搜索：动作示范"}
+  rest_sec: 180
+
+- id: incline_chest_press_machine
+  batch: gym-1
+  source: authored
+  environments: [gym]
+  equipment: [leverage_machine]
+  slot: main
+  tags: [push, loaded, shoulder_stress]
+  muscles:
+    primary: [chest]
+    secondary: [triceps, delts_front]
+  name: {en: "Machine Incline Chest Press", zh: "器械上斜推胸"}
+  aka: {en: ["incline press"], zh: ["上斜推胸", "器械推胸"]}
+  one_liner: {en: "Fixed-path press that hits the upper chest without worrying about balance.", zh: "固定轨道的推胸动作，不用操心平衡，专注练上胸。"}
+  how_to:
+    en:
+      - "Set the seat so the handles line up with the top of your chest."
+      - "Sit back with shoulder blades pinned to the pad."
+      - "Press the handles up and slightly forward until your arms are extended but not locked."
+      - "Lower back with control until you feel a stretch across the upper chest."
+    zh:
+      - "调整座椅高度，让握把对齐上胸位置。"
+      - "坐稳，肩胛贴住靠垫。"
+      - "把握把往斜上方推出，手臂伸直但不要锁死肘关节。"
+      - "有控制地放回，感觉到上胸有拉伸感即可。"
+  cues_good:
+    en: ["Shoulder blades stay pinned to the pad, not lifting off", "Push feels centered in the upper chest, not the front of the shoulder"]
+    zh: ["整组肩胛贴紧靠垫不离开", "发力点在上胸而不是肩前"]
+  red_flags:
+    - signal: {en: "Shoulders creep up toward your ears as the set gets harder", zh: "组数越练越累时肩膀往耳朵方向耸起"}
+      action: {en: "Reset the shoulder blades down before every rep and drop one pin on the stack", zh: "每一次推之前重新把肩胛下沉，并把配重减一档"}
+    - signal: {en: "A pinch at the front of the shoulder on the way up", zh: "推起过程中肩前侧有夹挤感"}
+      action: {en: "Shorten the range so the handles stop a hand's width before full extension", zh: "缩短行程，推到离伸直还差一掌宽的位置就停"}
+  constraints: [general.stop_on_sharp_pain, shoulder.moderate_rom]
+  media:
+    kind: video
+    url: "https://www.youtube.com/results?search_query=incline+chest+press+machine+form"
+    label: {en: "Search: form demos", zh: "搜索：动作示范"}
+  rest_sec: 150
+
+- id: flat_dumbbell_press
+  batch: gym-1
+  source: authored
+  environments: [gym]
+  equipment: [dumbbell, bench]
+  slot: compound
+  tags: [push, loaded, shoulder_stress]
+  muscles:
+    primary: [chest]
+    secondary: [triceps, delts_front]
+  name: {en: "Flat Dumbbell Press", zh: "哑铃卧推"}
+  aka: {en: ["dumbbell bench press"], zh: ["哑铃平推"]}
+  one_liner: {en: "Dumbbell version of the bench press that lets each arm find its own path.", zh: "哑铃版卧推，双臂各自找路径，比杠铃更照顾肩关节。"}
+  how_to:
+    en:
+      - "Sit on the bench with a dumbbell on each thigh, then lie back as you kick them up to your shoulders."
+      - "Plant your feet and press both dumbbells straight up until your arms are extended."
+      - "Lower them with control to the sides of your chest, elbows at about 45 degrees."
+      - "Press back up without letting the dumbbells drift toward your face or your hips."
+    zh:
+      - "坐上卧推凳，双腿各放一只哑铃，然后借势躺下把哑铃带到肩膀两侧。"
+      - "双脚踩稳，把两只哑铃向上推直。"
+      - "有控制地下放到胸口两侧，大臂与身体约呈45度。"
+      - "推回起点，别让哑铃往脸的方向或往髋部方向偏。"
+  cues_good:
+    en: ["Both dumbbells arrive at the top at the same time", "Wrists stay stacked directly over the elbows"]
+    zh: ["两只哑铃同时到达最高点", "手腕始终在手肘正上方"]
+  red_flags:
+    - signal: {en: "One dumbbell finishes noticeably higher or later than the other", zh: "一只哑铃明显比另一只推得更高或更慢"}
+      action: {en: "Drop to a weight where both arms lock out together for three straight sets", zh: "减重到双臂能同时完全伸直，稳定练三组"}
+    - signal: {en: "Front-of-shoulder pinch as the dumbbells reach chest level", zh: "哑铃放到胸口高度时肩前侧夹挤"}
+      action: {en: "Stop the descent a hand's width above your current bottom position", zh: "下放时提前一掌宽停住，不放到底"}
+  constraints: [general.stop_on_sharp_pain, shoulder.moderate_rom, shoulder.no_bottom_range]
+  media:
+    kind: video
+    url: "https://www.youtube.com/results?search_query=flat+dumbbell+bench+press+form"
+    label: {en: "Search: form demos", zh: "搜索：动作示范"}
+  rest_sec: 180
+
+- id: cable_chest_fly
+  batch: gym-1
+  source: authored
+  environments: [gym]
+  equipment: [cable_machine]
+  slot: isolation
+  tags: [push, loaded, shoulder_stress]
+  muscles:
+    primary: [chest]
+    secondary: [delts_front]
+  name: {en: "Cable Chest Fly", zh: "绳索夹胸"}
+  aka: {en: ["cable fly", "standing chest fly"], zh: ["夹胸", "龙门架夹胸"]}
+  one_liner: {en: "Standing fly that squeezes the chest through a wide, controlled arc.", zh: "站姿夹胸，让胸肌在大幅度弧线里持续发力。"}
+  how_to:
+    en:
+      - "Set both pulleys above shoulder height and stand in the middle, one foot slightly forward."
+      - "Start with arms out to the sides, a soft bend in the elbows."
+      - "Sweep the handles down and together in front of your chest."
+      - "Open back out slowly to the starting position without letting your shoulders roll forward."
+    zh:
+      - "把两侧滑轮调到肩以上高度，站在中间，一脚略微在前。"
+      - "双臂打开到身体两侧起始，手肘微屈。"
+      - "把握把沿弧线拉到胸前合拢。"
+      - "缓慢打开回到起始位置，别让肩膀往前塌。"
+  cues_good:
+    en: ["Squeeze happens in the chest, not the front of the shoulder", "Elbows keep a soft, constant bend all the way through"]
+    zh: ["夹紧感在胸口而不是肩前", "手肘全程保持微屈，弯度不变"]
+  red_flags:
+    - signal: {en: "Shoulders round forward to chase extra range at the finish", zh: "为了多拉一点范围，收尾时肩膀往前扣"}
+      action: {en: "Stop the sweep where your hands are level with your chest, not past it", zh: "拉到双手与胸口同高就停，不要越过"}
+    - signal: {en: "Sharp pinch at the front of the shoulder when the arms are wide open", zh: "手臂打开到最宽时肩前侧刺痛"}
+      action: {en: "Bring the starting position in a few inches so the arms don't open past your torso line", zh: "起始位置往内收几寸，别让手臂开到身体轮廓线之外"}
+  constraints: [general.stop_on_sharp_pain, shoulder.moderate_rom]
+  media:
+    kind: video
+    url: "https://www.youtube.com/results?search_query=cable+chest+fly+standing+form"
+    label: {en: "Search: form demos", zh: "搜索：动作示范"}
+  rest_sec: 75
+
+- id: weighted_dip
+  batch: gym-1
+  source: authored
+  environments: [gym]
+  equipment: [dip_station, dip_belt]
+  slot: compound
+  tags: [push, loaded, shoulder_stress, elbow_stress]
+  muscles:
+    primary: [chest, triceps]
+    secondary: [delts_front]
+  name: {en: "Weighted Dip", zh: "负重双杠臂屈伸"}
+  aka: {en: ["dip", "assisted dip"], zh: ["双杠臂屈伸", "撑体下压"]}
+  one_liner: {en: "Bodyweight-plus press on parallel bars that loads chest and triceps hard.", zh: "双杠支撑下压，加重后是练胸和三头最狠的动作之一。"}
+  how_to:
+    en:
+      - "Grip the bars, lock your arms out, and hang with a slight forward lean."
+      - "If adding load, clip a weight to a dip belt before you start."
+      - "Lower yourself under control until your shoulders are about level with your elbows."
+      - "Press back up to full arm extension without shrugging your shoulders up."
+    zh:
+      - "握住双杠，撑直手臂，身体略前倾悬空。"
+      - "需要加重时，训练前先把负重挂上腰带。"
+      - "有控制地下放，直到肩膀大约与手肘齐平。"
+      - "推回到手臂完全伸直，别用耸肩来完成动作。"
+  cues_good:
+    en: ["Torso stays leaned forward, not upright, for chest emphasis", "Shoulders stay down away from the ears the whole rep"]
+    zh: ["躯干保持前倾而不是直立，才吃得到胸", "整个动作肩膀都远离耳朵，不耸肩"]
+  red_flags:
+    - signal: {en: "You start bouncing out of the bottom to get back up", zh: "到最低点开始靠反弹借力起身"}
+      action: {en: "Cut the depth by a third and drop the added weight until you can pause at the bottom under control", zh: "深度减三分之一，先卸掉负重，练到能在最低点稳住不弹"}
+    - signal: {en: "Front-of-shoulder pinch at the bottom of the dip", zh: "下放到最低点时肩前侧夹挤"}
+      action: {en: "Stop the descent well above your current depth for the next few sessions and rebuild depth slowly", zh: "接下来几次训练明显提高最低点，慢慢再往下加深度"}
+  constraints: [general.stop_on_sharp_pain, shoulder.moderate_rom, shoulder.no_bottom_range, elbow.gradual_progression]
+  media:
+    kind: video
+    url: "https://www.youtube.com/results?search_query=weighted+dip+chest+triceps+form"
+    label: {en: "Search: form demos", zh: "搜索：动作示范"}
+  rest_sec: 165
+
+- id: lat_pulldown_neutral_grip
+  batch: gym-1
+  source: authored
+  environments: [gym]
+  equipment: [lat_pulldown_machine, neutral_grip_handle]
+  slot: main
+  tags: [pull, loaded]
+  muscles:
+    primary: [lats]
+    secondary: [biceps, back]
+  name: {en: "Neutral-Grip Lat Pulldown", zh: "中立握高位下拉"}
+  aka: {en: ["lat pulldown"], zh: ["高位下拉", "背肌下拉"]}
+  one_liner: {en: "Seated pulldown with palms facing each other, easy on the shoulders.", zh: "掌心相对的坐姿下拉，对肩关节比较友好。"}
+  how_to:
+    en:
+      - "Set the thigh pad snug and grab the neutral handles with palms facing in."
+      - "Sit tall and lean back slightly, chest lifted."
+      - "Pull the handles down to your upper chest, driving your elbows down and back."
+      - "Let the weight rise back up under control until your arms are fully extended."
+    zh:
+      - "调好大腿固定垫，握住中立握把，掌心相对。"
+      - "坐直，上身略微后倾，挺胸。"
+      - "把握把拉到上胸位置，手肘主动向下向后带动。"
+      - "有控制地放回，直到手臂完全伸直。"
+  cues_good:
+    en: ["Chest stays lifted through the whole pull, not caving forward", "Elbows lead the pull down, not the hands"]
+    zh: ["整个下拉过程挺胸，不塌胸", "手肘主动带动下拉，而不是手先发力"]
+  red_flags:
+    - signal: {en: "You start leaning way back and using body swing to move the weight", zh: "开始大幅后仰、靠甩身体带动重量"}
+      action: {en: "Drop the weight until you can pull it with your torso staying nearly still", zh: "减重到躯干几乎不晃也能拉动"}
+    - signal: {en: "A catch or click in the shoulder at the top of the stretch", zh: "手臂伸到顶端时肩膀有卡顿或弹响"}
+      action: {en: "Stop the ascent a few inches before full arm extension for the next few sets", zh: "接下来几组，伸到离完全伸直还差几寸就停"}
+  constraints: [general.stop_on_sharp_pain]
+  media:
+    kind: video
+    url: "https://www.youtube.com/results?search_query=neutral+grip+lat+pulldown+form"
+    label: {en: "Search: form demos", zh: "搜索：动作示范"}
+  rest_sec: 150
+
+- id: seated_cable_row
+  batch: gym-1
+  source: authored
+  environments: [gym]
+  equipment: [cable_machine, row_handle]
+  slot: main
+  tags: [pull, loaded, lumbar_stress]
+  muscles:
+    primary: [back]
+    secondary: [lats, biceps]
+  name: {en: "Seated Cable Row", zh: "坐姿绳索划船"}
+  aka: {en: ["cable row", "seated row"], zh: ["坐姿划船"]}
+  one_liner: {en: "Horizontal pull off a low pulley that builds mid-back thickness.", zh: "低位滑轮的水平拉，练出中背厚度。"}
+  how_to:
+    en:
+      - "Sit with knees slightly bent, feet braced on the platform, and grab the handle."
+      - "Sit up tall with a natural arch in your lower back before you pull."
+      - "Pull the handle to your stomach, squeezing your shoulder blades together."
+      - "Let your arms extend back out under control without your lower back rounding."
+    zh:
+      - "坐好，膝盖微屈，双脚蹬稳踏板，握住把手。"
+      - "拉之前先坐直，下背保持自然前凹。"
+      - "把把手拉到腹部附近，肩胛主动夹紧。"
+      - "有控制地伸直手臂还原，下背不要跟着弓起。"
+  cues_good:
+    en: ["Torso stays upright through the pull, not rocking forward and back", "Squeeze happens between the shoulder blades, not just the arms"]
+    zh: ["拉的过程躯干保持直立，不前后晃动", "夹紧感在肩胛之间，不只是手臂在用力"]
+  red_flags:
+    - signal: {en: "You rock your torso forward and back to add momentum", zh: "靠躯干前后晃动来借力"}
+      action: {en: "Drop the weight and brace your feet harder until your torso stays still", zh: "减重并把脚蹬得更稳，直到躯干不晃"}
+    - signal: {en: "Lower back rounds or overarches to finish the pull", zh: "为完成动作下背弓起或过度前凹"}
+      action: {en: "Shorten the range at both ends until your spine stays neutral for every rep", zh: "两端行程都缩短，直到每一下腰都能保持中立"}
+  constraints: [general.stop_on_sharp_pain, lumbar.neutral_spine]
+  media:
+    kind: video
+    url: "https://www.youtube.com/results?search_query=seated+cable+row+form"
+    label: {en: "Search: form demos", zh: "搜索：动作示范"}
+  rest_sec: 150
+
+- id: chest_supported_dumbbell_row
+  batch: gym-1
+  source: authored
+  environments: [gym]
+  equipment: [dumbbell, incline_bench]
+  slot: main
+  tags: [pull, loaded]
+  muscles:
+    primary: [back]
+    secondary: [lats, biceps]
+  name: {en: "Chest-Supported Dumbbell Row", zh: "俯撑哑铃划船"}
+  aka: {en: ["chest supported row", "incline bench row"], zh: ["支撑划船"]}
+  one_liner: {en: "Row done chest-down on an incline bench, so the back does the work without the lower back bracing.", zh: "俯撑在上斜凳上做划船，靠垫撑住胸口，下背不用发力稳定。"}
+  how_to:
+    en:
+      - "Set an incline bench to about 30 degrees and lie chest-down with a dumbbell in each hand."
+      - "Let your arms hang straight down, shoulder blades relaxed."
+      - "Pull both dumbbells up toward your hips, driving your elbows back."
+      - "Lower them under control until your arms are fully extended again."
+    zh:
+      - "上斜凳调到约30度，俯撑上去，胸口贴垫，双手各握一只哑铃。"
+      - "双臂自然下垂，肩胛放松。"
+      - "把两只哑铃拉向髋部方向，手肘主动向后带。"
+      - "有控制地放下，直到手臂再次完全伸直。"
+  cues_good:
+    en: ["Chest stays pinned to the pad the whole set", "Elbows travel back past your ribs, not just up"]
+    zh: ["整组胸口都贴着靠垫", "手肘拉过肋骨后方，而不只是往上抬"]
+  red_flags:
+    - signal: {en: "Your chest lifts off the pad to help yank the weight up", zh: "胸口离开靠垫来帮忙甩动重量"}
+      action: {en: "Drop the weight until your chest stays glued to the pad for every rep", zh: "减重到每一下胸口都能贴住靠垫"}
+    - signal: {en: "One shoulder shrugs up higher than the other at the top", zh: "顶端一侧肩膀明显比另一侧耸得更高"}
+      action: {en: "Slow the pull down and stop a beat before the top until both sides match", zh: "放慢拉的速度，顶端提前一点停住，直到两侧对称"}
+  constraints: [general.stop_on_sharp_pain]
+  media:
+    kind: video
+    url: "https://www.youtube.com/results?search_query=chest+supported+dumbbell+row+form"
+    label: {en: "Search: form demos", zh: "搜索：动作示范"}
+  rest_sec: 150
+
+- id: barbell_row
+  batch: gym-1
+  source: authored
+  environments: [gym]
+  equipment: [barbell]
+  slot: compound
+  tags: [pull, loaded, lumbar_stress]
+  muscles:
+    primary: [back]
+    secondary: [lats, biceps]
+  name: {en: "Barbell Row", zh: "杠铃划船"}
+  aka: {en: ["bent-over row"], zh: ["俯身划船"]}
+  one_liner: {en: "Bent-over pull off the floor that loads the whole back at once.", zh: "俯身从地面拉起杠铃，一次性练到整个背部。"}
+  how_to:
+    en:
+      - "Stand over the bar, hinge at the hips until your torso is near horizontal, knees soft."
+      - "Grip just outside shoulder width and let the bar hang with arms straight."
+      - "Pull the bar up to your lower ribs, elbows driving up and back."
+      - "Lower it under control back to the hang position without your hips rising first."
+    zh:
+      - "站在杠铃上方，从髋部铰链前倾，直到躯干接近水平，膝盖微屈。"
+      - "略比肩宽握杠，手臂伸直，杠铃自然下垂。"
+      - "把杠铃拉到下肋位置，手肘主动向上向后带。"
+      - "有控制地放回悬垂位置，别让髋先起。"
+  cues_good:
+    en: ["Torso angle stays fixed through the set, not creeping upright", "Hips and shoulders rise together if you reset between reps"]
+    zh: ["整组躯干角度保持不变，不会越拉越直", "两次之间重新站起时髋和肩同时抬起"]
+  red_flags:
+    - signal: {en: "You start using a hip jerk to heave the bar up", zh: "开始靠猛地挺髋来把杠铃甩上去"}
+      action: {en: "Drop the weight until you can pull with your torso angle staying still", zh: "减重到躯干角度全程不晃也能拉动"}
+    - signal: {en: "Lower back rounds under the bar as you set up or pull", zh: "架起或拉的过程中下背在杠铃下方弓起"}
+      action: {en: "Reset with a lighter bar and shorter range until neutral spine holds for every rep", zh: "减重、缩短行程重新来，直到每一下都能保持腰部中立"}
+  constraints: [general.stop_on_sharp_pain, lumbar.neutral_spine, lumbar.hip_leads]
+  media:
+    kind: video
+    url: "https://www.youtube.com/results?search_query=barbell+row+form"
+    label: {en: "Search: form demos", zh: "搜索：动作示范"}
+  rest_sec: 180
+
+- id: face_pull_cable
+  batch: gym-1
+  source: authored
+  environments: [gym]
+  equipment: [cable_machine, rope_attachment]
+  slot: isolation
+  tags: [pull, loaded]
+  muscles:
+    primary: [delts_rear]
+    secondary: [traps, back]
+  name: {en: "Cable Face Pull", zh: "绳索面拉"}
+  aka: {en: ["face pull"], zh: ["面拉"]}
+  one_liner: {en: "Rope pull to the face that trains the rear shoulder and upper back together.", zh: "把绳索拉向脸部，同时练到肩后侧和上背。"}
+  how_to:
+    en:
+      - "Set a rope attachment at roughly face height and step back until the cable is taut."
+      - "Grip the rope with thumbs pointing back and start with arms extended forward."
+      - "Pull the rope toward your face, splitting your hands apart as your elbows go high and wide."
+      - "Return slowly to the start without letting your shoulders round forward."
+    zh:
+      - "把绳索把手调到约脸部高度，退后站到绳索绷紧。"
+      - "拇指朝后握住绳索，手臂先向前伸直起始。"
+      - "把绳索拉向脸部，双手边拉边分开，手肘抬高外展。"
+      - "缓慢还原，别让肩膀往前塌。"
+  cues_good:
+    en: ["Elbows finish above shoulder height, not level with them", "You feel it between the shoulder blades and the back of the shoulders"]
+    zh: ["收尾时手肘高于肩，不是与肩齐平", "发力感在肩胛之间和肩后侧"]
+  red_flags:
+    - signal: {en: "You lean back and use your body weight to yank the rope in", zh: "靠身体后仰、用体重把绳索甩过来"}
+      action: {en: "Drop the weight and keep your torso still until the pull comes from your arms alone", zh: "减重并保持躯干不动，让拉力全部来自手臂"}
+    - signal: {en: "A pinch at the front of the shoulder as your elbows come up high", zh: "手肘抬高时肩前侧有夹挤感"}
+      action: {en: "Pull to a slightly lower elbow height for the next few sessions", zh: "接下来几次训练把手肘抬起的高度调低一点"}
+  constraints: [general.stop_on_sharp_pain]
+  media:
+    kind: video
+    url: "https://www.youtube.com/results?search_query=cable+face+pull+form"
+    label: {en: "Search: form demos", zh: "搜索：动作示范"}
+  rest_sec: 75
+
+- id: dumbbell_lateral_raise
+  batch: gym-1
+  source: authored
+  environments: [gym]
+  equipment: [dumbbell]
+  slot: isolation
+  tags: [loaded, shoulder_stress]
+  muscles:
+    primary: [delts_side]
+    secondary: [traps]
+  name: {en: "Dumbbell Lateral Raise", zh: "哑铃侧平举"}
+  aka: {en: ["side raise", "lateral raise"], zh: ["侧平举"]}
+  one_liner: {en: "Arms-out raise that isolates the side of the shoulder.", zh: "手臂向侧方举起，专门练肩侧。"}
+  how_to:
+    en:
+      - "Stand tall with a dumbbell in each hand at your sides, a soft bend in the elbows."
+      - "Raise both arms out to the sides until they're about level with your shoulders."
+      - "Lead with your elbows, not your hands, and keep the bend in your elbow constant."
+      - "Lower back down under control instead of letting the weights drop."
+    zh:
+      - "站直，双手各握一只哑铃放在身体两侧，手肘微屈。"
+      - "把双臂向两侧举起，大约到肩膀高度。"
+      - "手肘带动方向，而不是手先动，肘部弯曲角度全程不变。"
+      - "有控制地放下，别让哑铃直接掉下去。"
+  cues_good:
+    en: ["Traps stay quiet, no shrug up toward the ears", "Both arms rise to the same height at the same time"]
+    zh: ["斜方肌保持放松，不往耳朵方向耸", "双臂同时举到同样的高度"]
+  red_flags:
+    - signal: {en: "You start swinging the weight up with your hips and traps instead of your shoulders", zh: "开始靠髋部和斜方肌甩动重量而不是肩侧发力"}
+      action: {en: "Drop to a lighter dumbbell and slow the tempo until the traps stay quiet", zh: "换更轻的哑铃并放慢速度，直到斜方肌不再借力"}
+    - signal: {en: "A pinch at the top of the shoulder above about shoulder height", zh: "举到肩以上时肩上方出现夹挤感"}
+      action: {en: "Cap the height at shoulder level instead of raising higher for the next few sessions", zh: "接下来几次训练把高度上限压在肩部，不再往上举"}
+  constraints: [general.stop_on_sharp_pain, shoulder.moderate_rom]
+  media:
+    kind: video
+    url: "https://www.youtube.com/results?search_query=dumbbell+lateral+raise+form"
+    label: {en: "Search: form demos", zh: "搜索：动作示范"}
+  rest_sec: 75
+
+- id: seated_dumbbell_shoulder_press_neutral_grip
+  batch: gym-1
+  source: authored
+  environments: [gym]
+  equipment: [dumbbell, bench]
+  slot: compound
+  tags: [push, loaded, shoulder_stress, overhead]
+  muscles:
+    primary: [delts_front]
+    secondary: [triceps, delts_side]
+  name: {en: "Seated Neutral-Grip Dumbbell Shoulder Press", zh: "坐姿中立握哑铃肩推"}
+  aka: {en: ["shoulder press", "overhead press"], zh: ["肩推", "过顶推举"]}
+  one_liner: {en: "Overhead press with palms facing in, a shoulder-friendlier way to press overhead.", zh: "掌心相对的坐姿肩推，是对肩关节更友好的过顶推法。"}
+  how_to:
+    en:
+      - "Sit on a bench with back support, a dumbbell in each hand at shoulder height, palms facing in."
+      - "Brace your core and press both dumbbells straight up."
+      - "Stop just short of locking your elbows out at the top."
+      - "Lower back down under control to about ear height before pressing again."
+    zh:
+      - "坐在有靠背的凳子上，双手各握一只哑铃放在肩部高度，掌心相对。"
+      - "收紧核心，把两只哑铃向上推直。"
+      - "顶端留一点余量，不要把手肘完全锁死。"
+      - "有控制地放回耳朵高度左右，再进行下一次推举。"
+  cues_good:
+    en: ["Ribs stay down, no big arch in the lower back to finish a rep", "Both dumbbells reach the top together"]
+    zh: ["肋骨保持下沉，不靠下背过度后仰完成动作", "两只哑铃同时到达最高点"]
+  red_flags:
+    - signal: {en: "Your lower back arches hard to help the last few reps up", zh: "最后几次靠下背大幅后仰借力"}
+      action: {en: "Drop the weight and press against the bench back until your ribs stay down", zh: "减重并让肋骨贴住靠背发力，直到不再借助后仰"}
+    - signal: {en: "A pinch at the top of the shoulder as the dumbbells pass ear height", zh: "哑铃推过耳朵高度时肩上方夹挤"}
+      action: {en: "Stop the press a few inches before full lockout for the next few sessions", zh: "接下来几次训练在快到顶端前几寸就停住，不完全锁死"}
+  constraints: [general.stop_on_sharp_pain, shoulder.moderate_rom, shoulder.no_bottom_range]
+  media:
+    kind: video
+    url: "https://www.youtube.com/results?search_query=seated+dumbbell+shoulder+press+neutral+grip+form"
+    label: {en: "Search: form demos", zh: "搜索：动作示范"}
+  rest_sec: 165
+
+- id: cable_triceps_pushdown
+  batch: gym-1
+  source: authored
+  environments: [gym]
+  equipment: [cable_machine, straight_bar]
+  slot: isolation
+  tags: [push, loaded, elbow_stress]
+  muscles:
+    primary: [triceps]
+  name: {en: "Cable Triceps Pushdown", zh: "绳索三头下压"}
+  aka: {en: ["triceps pushdown"], zh: ["三头下压"]}
+  one_liner: {en: "Elbows-pinned pushdown that isolates the triceps.", zh: "手肘固定在身体两侧的下压动作，专练三头肌。"}
+  how_to:
+    en:
+      - "Set a bar or rope on a high pulley and grab it with elbows pinned to your sides."
+      - "Start with forearms roughly parallel to the floor."
+      - "Push the attachment down until your arms are fully extended, keeping elbows locked in place."
+      - "Let it rise back up under control without your elbows drifting forward."
+    zh:
+      - "把直杆或绳索挂在高位滑轮，握住时手肘贴紧身体两侧。"
+      - "起始时前臂大约与地面平行。"
+      - "把把手压到手臂完全伸直，手肘全程固定不动。"
+      - "有控制地放回，别让手肘往前漂移。"
+  cues_good:
+    en: ["Elbows stay glued to your sides for the whole set", "The stretch and squeeze both happen at the elbow, not the shoulder"]
+    zh: ["整组手肘都贴紧身体两侧", "拉伸和收紧感都在肘部，不在肩膀"]
+  red_flags:
+    - signal: {en: "Your elbows drift forward and your shoulders lean into the pushdown", zh: "手肘往前漂、肩膀跟着往前压来帮忙"}
+      action: {en: "Drop the weight and pin your elbows to your ribs before starting the next set", zh: "减重，下一组开始前先把手肘固定在肋骨旁"}
+    - signal: {en: "A nagging ache on the inside or outside of the elbow that lingers after the set", zh: "这组做完，肘内侧或外侧有持续的酸痛感"}
+      action: {en: "Drop the load for the next few sessions and add reps back slowly instead of weight", zh: "接下来几次训练先减重，用增加次数代替加重量慢慢恢复"}
+  constraints: [general.stop_on_sharp_pain, elbow.gradual_progression]
+  media:
+    kind: video
+    url: "https://www.youtube.com/results?search_query=cable+triceps+pushdown+form"
+    label: {en: "Search: form demos", zh: "搜索：动作示范"}
+  rest_sec: 75
+
+- id: dumbbell_biceps_curl
+  batch: gym-1
+  source: authored
+  environments: [gym]
+  equipment: [dumbbell]
+  slot: isolation
+  tags: [pull, loaded, elbow_stress]
+  muscles:
+    primary: [biceps]
+    secondary: [forearms]
+  name: {en: "Dumbbell Biceps Curl", zh: "哑铃弯举"}
+  aka: {en: ["biceps curl", "arm curl"], zh: ["弯举", "二头弯举"]}
+  one_liner: {en: "Standing curl that isolates the biceps through a full range.", zh: "站姿弯举，让二头肌走完整幅度。"}
+  how_to:
+    en:
+      - "Stand tall with a dumbbell in each hand, arms hanging at your sides, palms forward."
+      - "Curl both dumbbells up toward your shoulders without swinging your torso."
+      - "Squeeze briefly at the top, then lower with control back to a full arm extension."
+      - "Keep your elbows pinned close to your ribs through the whole rep."
+    zh:
+      - "站直，双手各握一只哑铃自然下垂，掌心朝前。"
+      - "把哑铃弯举向肩膀方向，别靠晃躯干借力。"
+      - "顶端稍作停顿收紧，再有控制地放回手臂完全伸直。"
+      - "整个动作手肘都贴紧肋骨旁。"
+  cues_good:
+    en: ["Only your forearms move, elbows stay fixed in place", "Torso stays still, no backward lean to swing the weight up"]
+    zh: ["只有前臂在动，手肘位置不变", "躯干保持不动，不靠后仰甩动哑铃"]
+  red_flags:
+    - signal: {en: "You start leaning back and swinging the dumbbells up with momentum", zh: "开始后仰、靠惯性把哑铃甩上去"}
+      action: {en: "Drop to a lighter weight and pin your elbows to your sides until the swing disappears", zh: "换更轻的哑铃并把手肘固定在身体两侧，直到不再借力晃动"}
+    - signal: {en: "A nagging ache on the inside of the elbow that shows up the next day", zh: "第二天肘内侧出现持续酸痛"}
+      action: {en: "Cut the weight for the next couple of sessions and let the range stay short of full extension", zh: "接下来几次训练减重，行程先不放到完全伸直"}
+  constraints: [general.stop_on_sharp_pain, elbow.gradual_progression]
+  media:
+    kind: video
+    url: "https://www.youtube.com/results?search_query=dumbbell+biceps+curl+form"
+    label: {en: "Search: form demos", zh: "搜索：动作示范"}
+  rest_sec: 75
+
+- id: cable_rear_delt_fly
+  batch: gym-1
+  source: authored
+  environments: [gym]
+  equipment: [cable_machine]
+  slot: isolation
+  tags: [pull, loaded]
+  muscles:
+    primary: [delts_rear]
+    secondary: [traps, back]
+  name: {en: "Cable Rear Delt Fly", zh: "绳索反向飞鸟"}
+  aka: {en: ["rear delt fly", "reverse fly"], zh: ["反向飞鸟", "肩后飞鸟"]}
+  one_liner: {en: "Cross-body pull that isolates the back of the shoulder.", zh: "交叉体前的拉动，专门练肩膀后侧。"}
+  how_to:
+    en:
+      - "Set two pulleys at chest height and cross the handles so left hand takes the right cable and vice versa."
+      - "Stand in the middle with a slight forward lean and arms crossed in front of you."
+      - "Pull both handles out and back in a wide arc until your arms are in line with your shoulders."
+      - "Return slowly to the crossed starting position, keeping a soft bend in your elbows throughout."
+    zh:
+      - "把两侧滑轮调到胸部高度，握把交叉，左手拉右侧、右手拉左侧。"
+      - "站在中间，身体略前倾，双臂在身前交叉。"
+      - "把双手沿宽弧线向外向后拉开，直到手臂与肩膀成一条线。"
+      - "缓慢还原到交叉起始位置，手肘全程保持微屈。"
+  cues_good:
+    en: ["Squeeze lands between the shoulder blades, not in the upper traps", "Elbows keep a soft, steady bend the whole way"]
+    zh: ["收紧感在肩胛之间，不是在斜方肌上部", "手肘全程保持一致的微屈"]
+  red_flags:
+    - signal: {en: "You shrug your shoulders up to your ears to finish pulling the handles back", zh: "为了把握把拉到位而耸肩到接近耳朵"}
+      action: {en: "Drop the weight and reset your shoulders down before every rep until the shrug disappears", zh: "减重，每一下动作前先把肩膀下沉，直到不再耸肩"}
+    - signal: {en: "A pinch at the back of the shoulder as your arms reach full width", zh: "手臂拉到最宽时肩后侧出现夹挤感"}
+      action: {en: "Stop the arc a few inches before full width for the next few sessions", zh: "接下来几次训练拉到接近最宽前几寸就停"}
+  constraints: [general.stop_on_sharp_pain]
+  media:
+    kind: video
+    url: "https://www.youtube.com/results?search_query=cable+rear+delt+fly+form"
+    label: {en: "Search: form demos", zh: "搜索：动作示范"}
+  rest_sec: 75

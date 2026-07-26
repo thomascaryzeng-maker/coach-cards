@@ -1,0 +1,39 @@
+# 生成页面的界面文案。动作内容来自 library/，这里只负责动作卡外面的那层壳。
+#
+# log_due 里的 {big} / {small} 由 scripts/build.py 按单位填入，
+# 保证提示的加重幅度和按钮上的步进一致。
+title: "训练动作卡"
+
+wake_off: "屏幕常亮：关"
+wake_on: "屏幕常亮：开"
+wake_unsupported: "此浏览器不支持常亮"
+theme: "深 / 浅色"
+export: "导出记录"
+export_empty: "还没有记录"
+
+timer_stop: "停止"
+timer_running: "组间休息"
+timer_done: "歇够了，下一组。"
+timer_button: "休息 {sec}s"
+
+log_save: "记一笔"
+log_full: "全组做满"
+log_full_mark: "满"
+log_empty: "还没有记录。「做满」= 每组都到次数上限、且动作没变形。同一重量连续两次做满，页面会提醒你加重。"
+log_due: "连续两次做满，下次加重（{small}–{big}{unit}）。"
+
+tier_40: "40min 保底"
+tier_60: "60min 基线"
+tier_90: "90min 完整"
+tier_aria: "训练时长档位"
+tier_badge: "{tier}min"
+
+how_summary: "怎么做 / 做对的信号"
+cues_title: "做对的信号"
+media_video: "看：动作示范"
+media_gif: "显示动图"
+
+limits_title: "你的限制条件，每次训练都适用。"
+foot_disclaimer: "这是通用健身信息，不是医疗建议。卡片看不到你的动作：不舒服就停下这一组，找专业人士看一看。"
+attribution_gif: "动图 © Gym visual · gymvisual.com（保留署名使用）"
+built: "构建"

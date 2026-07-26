@@ -1,0 +1,479 @@
+# No-equipment exercises, doorway pull-up bar at most - batch bw-1
+- id: push_up
+  batch: bw-1
+  source: authored
+  environments: [bodyweight, home_dumbbell, gym]
+  equipment: []
+  slot: main
+  tags: [push, bodyweight_only, wrist_extension_loaded]
+  muscles:
+    primary: [chest, triceps]
+    secondary: [delts_front, core]
+  name: {en: "Push-Up", zh: "俯卧撑"}
+  aka: {en: ["floor press", "press-up"], zh: ["卧撑"]}
+  one_liner: {en: "A full-body push you scale by hand height and tempo - no equipment needed.", zh: "全身推力动作，靠手部高度和节奏就能调难度，不需要任何器械。"}
+  how_to:
+    en:
+      - "Set your hands slightly wider than shoulders, body in one straight line from head to heels."
+      - "Brace your core and squeeze your glutes before you move."
+      - "Lower your chest to just above the floor, elbows at about 45 degrees."
+      - "Push the floor away and lock out without letting the hips sag."
+    zh:
+      - "双手略比肩宽撑地，身体从头到脚踝保持一条直线。"
+      - "动作前先收紧核心、夹紧臀部。"
+      - "胸口下降到接近地面，手肘约呈45度。"
+      - "用力把地板推开撑直，不要让髋部下沉。"
+  cues_good:
+    en: ["Straight line from shoulders to ankles", "Elbows track back, not flared to 90 degrees"]
+    zh: ["肩到脚踝一条直线", "手肘向后收，不横向张开成90度"]
+  red_flags:
+    - signal: {en: "Wrist ache at the base of the palm", zh: "掌根处酸痛"}
+      action: {en: "Do the set on push-up handles or fists to keep the wrist straight", zh: "改用俯卧撑架或握拳撑地，让手腕保持中立"}
+    - signal: {en: "Hips sag or lower back arches to finish reps", zh: "髋部下沉或腰部塌陷才能做完动作"}
+      action: {en: "Cut the set short and regress to incline push-ups until the line holds", zh: "提前结束这组，退阶做斜板俯卧撑，直到能保持直线"}
+  constraints: [wrist.neutral_grip]
+  media:
+    kind: video
+    url: "https://www.youtube.com/results?search_query=push+up+form"
+    label: {en: "Search: push-up form", zh: "搜索：俯卧撑动作示范"}
+  rest_sec: 75
+- id: incline_push_up
+  batch: bw-1
+  source: authored
+  environments: [bodyweight, home_dumbbell, gym]
+  equipment: [elevated surface]
+  slot: main
+  tags: [push, bodyweight_only, wrist_extension_loaded]
+  muscles:
+    primary: [chest]
+    secondary: [triceps, delts_front, core]
+  name: {en: "Incline Push-Up", zh: "斜板俯卧撑"}
+  aka: {en: ["elevated push-up"], zh: ["高位俯卧撑"]}
+  one_liner: {en: "The easier push-up - hands on a bench or step cut the load, so lowering the surface each week is how you build to a full push-up.", zh: "俯卧撑的简化版，双手撑在高处减少负荷，每周降低支撑高度就是通向标准俯卧撑的进阶方式。"}
+  how_to:
+    en:
+      - "Place your hands on a stable bench, step or table edge, feet on the floor."
+      - "Line up head to heels in one straight plank."
+      - "Lower your chest toward the surface, elbows at about 45 degrees."
+      - "Press back up without letting the hips pike or sag."
+    zh:
+      - "双手撑在稳固的长凳、台阶或桌边，双脚着地。"
+      - "从头到脚跟保持一条直线，像平板支撑。"
+      - "胸口向支撑面下降，手肘约45度。"
+      - "撑回起始位置，不要塌腰也不要撅臀。"
+  cues_good:
+    en: ["Straight line, no hip sag", "Chest reaches the surface each rep"]
+    zh: ["身体一条直线，髋不下沉", "每次胸口都碰到支撑面"]
+  red_flags:
+    - signal: {en: "Wrist bends back and starts to ache", zh: "手腕后折并开始发酸"}
+      action: {en: "Lower the incline height or shift weight onto fists or handles", zh: "降低支撑高度，或改用拳撑、俯卧撑架"}
+  constraints: [wrist.neutral_grip]
+  media:
+    kind: video
+    url: "https://www.youtube.com/results?search_query=incline+push+up+form"
+    label: {en: "Search: incline push-up form", zh: "搜索：斜板俯卧撑动作示范"}
+  rest_sec: 60
+- id: pull_up
+  batch: bw-1
+  source: authored
+  environments: [bodyweight, gym]
+  equipment: [pull_up_bar]
+  slot: compound
+  tags: [pull, bodyweight_only, shoulder_stress, overhead]
+  muscles:
+    primary: [back, lats]
+    secondary: [biceps, forearms, delts_rear]
+  name: {en: "Pull-Up", zh: "引体向上"}
+  aka: {en: ["overhand pull-up"], zh: ["正手引体"]}
+  one_liner: {en: "The benchmark pulling move - overhand grip, full hang to chin over the bar. Progress with a band assist or negatives until you own the full rep.", zh: "拉类动作的标杆：正手握杠，从悬垂拉到下巴过杠。用弹力带辅助或做离心下放，直到能独立完成整个动作。"}
+  how_to:
+    en:
+      - "Hang from the bar with an overhand grip, hands just outside shoulder width."
+      - "Brace your core and pull your shoulder blades down before bending the elbows."
+      - "Pull until your chin clears the bar, driving elbows down and back."
+      - "Lower under control to a full hang before the next rep."
+    zh:
+      - "正手握杠悬垂，双手略比肩宽。"
+      - "先收紧核心、下沉肩胛，再开始屈肘。"
+      - "拉到下巴过杠，手肘朝下后方发力。"
+      - "缓慢下放到完全悬垂，再做下一次。"
+  cues_good:
+    en: ["Shoulder blades set before the pull starts", "Smooth path, no big kipping swing"]
+    zh: ["拉之前先下沉肩胛", "路径平稳，没有大幅甩动借力"]
+  red_flags:
+    - signal: {en: "Sharp pinch in the front of the shoulder at the top", zh: "顶端肩前侧刺痛"}
+      action: {en: "Stop a few centimeters short of full lockout and build the range gradually", zh: "顶部提前几厘米停住，幅度慢慢往上加"}
+    - signal: {en: "Can't complete a rep with clean form", zh: "做不出一个标准动作"}
+      action: {en: "Regress to a resistance band assist or a slow negative from the top", zh: "退阶用弹力带辅助，或从顶部做慢速离心下放"}
+  constraints: [shoulder.moderate_rom]
+  media:
+    kind: video
+    url: "https://www.youtube.com/results?search_query=pull+up+form"
+    label: {en: "Search: pull-up form", zh: "搜索：引体向上动作示范"}
+  rest_sec: 135
+- id: chin_up
+  batch: bw-1
+  source: authored
+  environments: [bodyweight, gym]
+  equipment: [pull_up_bar]
+  slot: compound
+  tags: [pull, bodyweight_only, shoulder_stress, overhead]
+  muscles:
+    primary: [back, biceps]
+    secondary: [lats, forearms]
+  name: {en: "Chin-Up", zh: "反手引体向上"}
+  aka: {en: ["underhand pull-up"], zh: ["反握引体"]}
+  one_liner: {en: "The underhand pull-up variant - usually a shorter range and more arm involvement, so it's a common entry point before the overhand version.", zh: "反手（掌心朝自己）版本的引体向上，通常幅度更短、手臂参与更多，常作为正手版本前的入门动作。"}
+  how_to:
+    en:
+      - "Hang from the bar with an underhand grip, hands about shoulder width."
+      - "Set your shoulder blades down and back before you pull."
+      - "Pull your chin over the bar, keeping elbows close to the body."
+      - "Lower under control to a full hang."
+    zh:
+      - "反手（掌心朝自己）握杠悬垂，双手约与肩同宽。"
+      - "拉之前先下沉后收肩胛。"
+      - "拉到下巴过杠，手肘贴近身体。"
+      - "缓慢下放回完全悬垂。"
+  cues_good:
+    en: ["Elbows stay close, not flared wide", "Chin clears the bar every rep"]
+    zh: ["手肘贴近身体，不外张", "每次下巴都过杠"]
+  red_flags:
+    - signal: {en: "Elbow or bicep tendon ache after sets", zh: "组后肘部或二头肌腱发酸"}
+      action: {en: "Cut volume in half this week and slow the lowering instead of adding reps", zh: "本周训练量减半，用慢速下放代替加次数"}
+    - signal: {en: "Shoulder catches at the bottom of the hang", zh: "悬垂底端肩部有卡顿感"}
+      action: {en: "Shorten the range at the bottom until the catch disappears", zh: "底端幅度先缩小，直到卡顿感消失"}
+  constraints: [shoulder.moderate_rom]
+  media:
+    kind: video
+    url: "https://www.youtube.com/results?search_query=chin+up+form"
+    label: {en: "Search: chin-up form", zh: "搜索：反手引体动作示范"}
+  rest_sec: 135
+- id: inverted_row
+  batch: bw-1
+  source: authored
+  environments: [bodyweight, gym]
+  equipment: [low_bar_or_table]
+  slot: main
+  tags: [pull, bodyweight_only]
+  muscles:
+    primary: [back]
+    secondary: [biceps, delts_rear, core]
+  name: {en: "Inverted Row", zh: "反向划船（低杠/桌下划船）"}
+  aka: {en: ["table row", "bodyweight row"], zh: ["桌下划船"]}
+  one_liner: {en: "A horizontal pull under a sturdy table or low bar - walk your feet out to make it harder, in to make it easier.", zh: "在稳固的桌子或低杠下方做的水平拉，脚往前走幅度加大变难，往回收变简单。"}
+  how_to:
+    en:
+      - "Lie under a sturdy table or low bar and grab the edge with an overhand grip."
+      - "Walk your feet out until your body is a straight line, heels on the floor."
+      - "Pull your chest to the bar or edge, squeezing the shoulder blades together."
+      - "Lower under control without letting the hips drop."
+    zh:
+      - "躺在稳固的桌子或低杠下方，正手抓住边缘。"
+      - "双脚向前走，直到身体呈一条直线，脚跟着地。"
+      - "把胸口拉向杠或桌边，肩胛用力夹紧。"
+      - "缓慢下放，不要让髋部掉下去。"
+  cues_good:
+    en: ["Straight line from shoulders to heels", "Chest, not chin, reaches the bar"]
+    zh: ["肩到脚跟一条直线", "是胸口而不是下巴够到杠"]
+  red_flags:
+    - signal: {en: "Hips sag and the lower back takes over", zh: "髋部下沉、腰部代偿发力"}
+      action: {en: "Bend the knees or walk feet closer in to reduce the lever until the line holds", zh: "屈膝或双脚往回收，减小杠杆直到能保持直线"}
+  constraints: []
+  media:
+    kind: video
+    url: "https://www.youtube.com/results?search_query=inverted+row+form"
+    label: {en: "Search: inverted row form", zh: "搜索：反向划船动作示范"}
+  rest_sec: 75
+- id: bodyweight_squat
+  batch: bw-1
+  source: authored
+  environments: [bodyweight, home_dumbbell, gym]
+  equipment: []
+  slot: main
+  tags: [squat, bodyweight_only, deep_knee_flexion]
+  muscles:
+    primary: [quads, glutes]
+    secondary: [hamstrings, adductors, core]
+  name: {en: "Bodyweight Squat", zh: "自重深蹲"}
+  aka: {en: ["air squat"], zh: ["自重蹲"]}
+  one_liner: {en: "The base squat pattern - build depth and reps first, then progress to a loaded or jump variation once this feels easy.", zh: "深蹲的基础模式，先练幅度和次数，练到轻松了再进阶到负重或跳跃版本。"}
+  how_to:
+    en:
+      - "Stand with feet shoulder width, toes turned out slightly."
+      - "Push your hips back and bend the knees, keeping your chest up."
+      - "Sit down to the depth that stays comfortable, knees tracking over the toes."
+      - "Drive through the whole foot to stand back up."
+    zh:
+      - "双脚与肩同宽站立，脚尖略外展。"
+      - "推髋后坐并屈膝，同时保持挺胸。"
+      - "下蹲到自己觉得舒适的深度，膝盖沿脚尖方向移动。"
+      - "全脚掌发力蹬地站起。"
+  cues_good:
+    en: ["Knees track over the toes, not caving in", "Chest stays up through the bottom"]
+    zh: ["膝盖跟脚尖方向一致，不内扣", "蹲到最低点时仍然挺胸"]
+  red_flags:
+    - signal: {en: "Front-of-knee ache that lingers the next day", zh: "膝前酸痛，第二天还在"}
+      action: {en: "Cut the depth by a third and rebuild it gradually over a few weeks", zh: "深度减少三分之一，用几周时间慢慢加回来"}
+  constraints: [knee.pain_free_range]
+  media:
+    kind: video
+    url: "https://www.youtube.com/results?search_query=bodyweight+squat+form"
+    label: {en: "Search: bodyweight squat form", zh: "搜索：自重深蹲动作示范"}
+  rest_sec: 75
+- id: reverse_lunge
+  batch: bw-1
+  source: authored
+  environments: [bodyweight, home_dumbbell, gym]
+  equipment: []
+  slot: main
+  tags: [lunge, bodyweight_only, deep_knee_flexion]
+  muscles:
+    primary: [quads, glutes]
+    secondary: [hamstrings, adductors, core]
+  name: {en: "Reverse Lunge", zh: "后退弓步"}
+  aka: {en: ["step-back lunge"], zh: ["后撤步弓步"]}
+  one_liner: {en: "A single-leg squat pattern that's easier on the knees than stepping forward - add reps per side or slow the tempo to progress.", zh: "单腿深蹲模式的一种，比前弓步对膝盖更友好，加单侧次数或放慢节奏就是进阶方式。"}
+  how_to:
+    en:
+      - "Stand tall with feet hip width."
+      - "Step one foot back and lower the back knee toward the floor."
+      - "Keep the front shin close to vertical and chest up."
+      - "Push through the front foot to return to standing."
+    zh:
+      - "站直，双脚与髋同宽。"
+      - "一只脚向后跨步，后膝向地面下降。"
+      - "前侧小腿尽量保持垂直，挺胸。"
+      - "前脚发力蹬地回到站立。"
+  cues_good:
+    en: ["Front knee stays over the ankle, not past the toes", "Torso stays upright through the whole rep"]
+    zh: ["前膝保持在脚踝上方，不过脚尖", "全程躯干保持直立"]
+  red_flags:
+    - signal: {en: "Front knee wobbles inward on the way up", zh: "起身时前膝向内晃动"}
+      action: {en: "Shorten the step and slow down until the knee tracks straight", zh: "缩短跨步距离并放慢速度，直到膝盖走直线"}
+  constraints: [knee.track_over_toes]
+  media:
+    kind: video
+    url: "https://www.youtube.com/results?search_query=reverse+lunge+form"
+    label: {en: "Search: reverse lunge form", zh: "搜索：后退弓步动作示范"}
+  rest_sec: 75
+- id: single_leg_glute_bridge
+  batch: bw-1
+  source: authored
+  environments: [bodyweight, home_dumbbell, gym]
+  equipment: []
+  slot: isolation
+  tags: [hinge, bodyweight_only, lumbar_stress]
+  muscles:
+    primary: [glutes]
+    secondary: [hamstrings, core]
+  name: {en: "Single-Leg Glute Bridge", zh: "单腿臀桥"}
+  aka: {en: ["one-leg hip bridge"], zh: ["单侧臀桥"]}
+  one_liner: {en: "Doubles the load per side versus a two-leg bridge - progress by slowing the tempo or adding a pause at the top.", zh: "比双腿臀桥单侧负荷翻倍，放慢节奏或顶点加停顿就是进阶方式。"}
+  how_to:
+    en:
+      - "Lie on your back, knees bent, feet flat on the floor."
+      - "Extend one leg straight or hold the knee to your chest."
+      - "Drive through the planted heel to lift your hips until your body is a straight line."
+      - "Squeeze the glute at the top, then lower under control."
+    zh:
+      - "仰卧，屈膝，双脚平放地面。"
+      - "一条腿伸直或屈膝抱向胸口。"
+      - "另一只脚的脚跟发力，把髋顶起到身体呈一条直线。"
+      - "顶点夹紧臀部，再缓慢放下。"
+  cues_good:
+    en: ["Hips stay level, not tilting to one side", "Glute does the work, not the lower back"]
+    zh: ["髋部保持水平，不向一侧歪斜", "发力的是臀部而不是腰"]
+  red_flags:
+    - signal: {en: "Lower back arches hard to reach full height", zh: "为了顶到最高点腰部用力后仰"}
+      action: {en: "Stop the lift a few centimeters lower until the back stays flat", zh: "顶点降低几厘米，直到腰部能保持平稳"}
+  constraints: [lumbar.neutral_spine]
+  media:
+    kind: video
+    url: "https://www.youtube.com/results?search_query=single+leg+glute+bridge+form"
+    label: {en: "Search: single-leg glute bridge form", zh: "搜索：单腿臀桥动作示范"}
+  rest_sec: 60
+- id: nordic_hamstring_curl
+  batch: bw-1
+  source: authored
+  environments: [bodyweight]
+  equipment: [partner_or_anchor]
+  slot: compound
+  tags: [hinge, bodyweight_only, knee_stress]
+  muscles:
+    primary: [hamstrings]
+    secondary: [glutes, core]
+  name: {en: "Assisted Nordic Hamstring Curl", zh: "辅助式北欧腘绳肌卷曲"}
+  aka: {en: ["Nordic curl"], zh: ["北欧腿弯举"]}
+  one_liner: {en: "A slow, controlled lowering with no external load - the assist (your hands, a band, or a partner) is what makes this trainable from day one, then you remove it as you get stronger.", zh: "在没有外部负重的情况下做缓慢可控的下放动作，辅助（手撑、弹力带或同伴帮忙）让你从第一天就能上手，随着力量增长再逐步减少辅助。"}
+  how_to:
+    en:
+      - "Kneel on a cushioned surface with your ankles anchored by a partner, bar, or heavy furniture."
+      - "Keep hips extended and body in a straight line from knees to head."
+      - "Lower your torso forward as slowly as you can control, catching yourself with your hands at the bottom."
+      - "Push back up with your hands to help, or reset from the floor."
+    zh:
+      - "在软垫上跪好，脚踝固定住（同伴按住、杠铃卡住或重家具压住）。"
+      - "髋保持伸展，身体从膝盖到头呈一条直线。"
+      - "尽可能缓慢地把上身向前放下，快到底时用双手撑地缓冲。"
+      - "用手推助力回到起始位置，或从地上重新跪起。"
+  cues_good:
+    en: ["The lowering stays slow and shaky, not a free fall", "Hips stay extended, no folding at the waist"]
+    zh: ["下放过程缓慢、有控制感，不是自由落体", "髋保持伸展，腰不折叠"]
+  red_flags:
+    - signal: {en: "Sharp pull behind the knee or in the hamstring", zh: "膝盖后侧或腘绳肌处刺痛"}
+      action: {en: "Stop the set - shorten the range and add more hand assistance next session", zh: "立即停止这组，下次训练缩小幅度、增加手部辅助"}
+    - signal: {en: "Knees ache from the kneeling surface", zh: "跪地的膝盖发酸"}
+      action: {en: "Add a thicker pad or folded towel under the knees", zh: "膝下垫更厚的垫子或叠起的毛巾"}
+  constraints: [knee.pain_free_range]
+  media:
+    kind: video
+    url: "https://www.youtube.com/results?search_query=assisted+nordic+hamstring+curl+form"
+    label: {en: "Search: assisted Nordic curl form", zh: "搜索：辅助式北欧腘绳肌卷曲示范"}
+  rest_sec: 135
+- id: pike_push_up
+  batch: bw-1
+  source: authored
+  environments: [bodyweight, home_dumbbell, gym]
+  equipment: []
+  slot: main
+  tags: [push, bodyweight_only, shoulder_stress, overhead, wrist_extension_loaded]
+  muscles:
+    primary: [delts_front, delts_side]
+    secondary: [triceps, traps, core]
+  name: {en: "Pike Push-Up", zh: "屈体俯卧撑（V字俯卧撑）"}
+  aka: {en: ["V push-up"], zh: ["V字撑"]}
+  one_liner: {en: "A bodyweight substitute for a shoulder press - raise your hips higher and elevate your feet on a step to make it harder.", zh: "自重版的肩部推举替代动作，把髋抬得更高、双脚垫高就能加大难度。"}
+  how_to:
+    en:
+      - "Start in a downward-dog position, hips high, hands and feet on the floor."
+      - "Bend the elbows and lower the top of your head toward the floor."
+      - "Keep the hips high throughout, elbows tracking slightly forward."
+      - "Push back up through the hands to the starting position."
+    zh:
+      - "从下犬式开始，髋部抬高，手脚撑地。"
+      - "屈肘，把头顶向地面靠近。"
+      - "全程保持髋部高位，手肘略朝前方移动。"
+      - "用手撑地推回起始位置。"
+  cues_good:
+    en: ["Hips stay high, hamstrings stay long", "Head moves in a straight line toward the floor, not forward"]
+    zh: ["髋部始终保持高位", "头部垂直靠近地面，而不是往前探"]
+  red_flags:
+    - signal: {en: "Pinch in the front or top of the shoulder", zh: "肩前侧或肩顶部夹挤感"}
+      action: {en: "Reduce the range - stop before the head gets close to the floor - or lower the hip angle", zh: "缩小幅度，头还没靠近地面就停，或降低髋部抬高角度"}
+    - signal: {en: "Wrist ache from the steep angle", zh: "手腕因角度陡而发酸"}
+      action: {en: "Do the set on fists or a slight incline to reduce wrist extension", zh: "改用拳撑或双手垫高一点，减少手腕后折"}
+  constraints: [shoulder.moderate_rom, wrist.neutral_grip]
+  media:
+    kind: video
+    url: "https://www.youtube.com/results?search_query=pike+push+up+form"
+    label: {en: "Search: pike push-up form", zh: "搜索：屈体俯卧撑动作示范"}
+  rest_sec: 75
+- id: wall_sit
+  batch: bw-1
+  source: authored
+  environments: [bodyweight, home_dumbbell, gym]
+  equipment: [wall]
+  slot: isolation
+  tags: [isometric, bodyweight_only, knee_stress]
+  muscles:
+    primary: [quads]
+    secondary: [glutes, calves, core]
+  name: {en: "Wall Sit", zh: "靠墙静蹲"}
+  aka: {en: ["wall squat hold"], zh: ["靠墙蹲"]}
+  one_liner: {en: "A pure time-under-tension hold - progress by adding seconds, not reps.", zh: "纯粹靠时间堆积张力的静态动作，进阶靠加秒数而不是加次数。"}
+  how_to:
+    en:
+      - "Lean your back against a wall and walk your feet out."
+      - "Slide down until your knees are at about 90 degrees."
+      - "Keep your back flat against the wall and knees over the ankles."
+      - "Hold for time, breathing normally, then slide back up."
+    zh:
+      - "背靠墙站好，双脚向前走出一段距离。"
+      - "沿墙下滑，直到膝盖大约呈90度。"
+      - "背部始终贴墙，膝盖保持在脚踝正上方。"
+      - "计时保持，正常呼吸，时间到后沿墙滑回站立。"
+  cues_good:
+    en: ["Back stays flat against the wall the whole time", "Knees don't drift past the toes"]
+    zh: ["背部全程贴墙", "膝盖不超过脚尖"]
+  red_flags:
+    - signal: {en: "Front-of-knee ache building during the hold", zh: "静蹲过程中膝前酸痛加剧"}
+      action: {en: "Raise the seat height for a smaller knee bend and rebuild the angle over weeks", zh: "抬高蹲坐高度（减小屈膝角度），用几周时间慢慢加深角度"}
+  constraints: [knee.pain_free_range]
+  media:
+    kind: video
+    url: "https://www.youtube.com/results?search_query=wall+sit+form"
+    label: {en: "Search: wall sit form", zh: "搜索：靠墙静蹲动作示范"}
+  rest_sec: 60
+- id: calf_raise_single_leg
+  batch: bw-1
+  source: authored
+  environments: [bodyweight, home_dumbbell, gym]
+  equipment: []
+  slot: isolation
+  tags: [bodyweight_only]
+  muscles:
+    primary: [calves]
+    secondary: []
+  name: {en: "Single-Leg Calf Raise", zh: "单腿提踵"}
+  aka: {en: ["one-leg heel raise"], zh: ["单侧提踵"]}
+  one_liner: {en: "Doubles the load per leg over a two-leg raise - stand on a step to add range, or slow the lowering to add difficulty without extra reps.", zh: "比双腿提踵单侧负荷更大，站在台阶边缘能增加幅度，放慢下放速度也能在不加次数的情况下加大难度。"}
+  how_to:
+    en:
+      - "Stand on one leg, holding a wall or doorframe for balance if needed."
+      - "Rise onto the ball of your foot as high as you can."
+      - "Pause briefly at the top."
+      - "Lower slowly until your heel is just above the floor, then repeat."
+    zh:
+      - "单腿站立，需要时扶墙或门框保持平衡。"
+      - "尽量高地踮起脚尖。"
+      - "在最高点稍作停顿。"
+      - "缓慢下放到脚跟接近地面，再重复。"
+  cues_good:
+    en: ["Rises straight up, no ankle rolling in or out", "Full stretch at the bottom each rep"]
+    zh: ["垂直上升，脚踝不内外晃动", "每次下放到底都有明显拉伸感"]
+  red_flags:
+    - signal: {en: "Sharp pain in the Achilles or arch", zh: "跟腱或足弓处刺痛"}
+      action: {en: "Stop and switch to a two-leg raise with a smaller range for a few sessions", zh: "立即停止，改做双腿提踵并缩小幅度，练几次再恢复单腿"}
+  constraints: []
+  media:
+    kind: video
+    url: "https://www.youtube.com/results?search_query=single+leg+calf+raise+form"
+    label: {en: "Search: single-leg calf raise form", zh: "搜索：单腿提踵动作示范"}
+  rest_sec: 60
+- id: step_up
+  batch: bw-1
+  source: authored
+  environments: [bodyweight, home_dumbbell, gym]
+  equipment: [chair_or_step]
+  slot: main
+  tags: [lunge, bodyweight_only, knee_stress]
+  muscles:
+    primary: [quads, glutes]
+    secondary: [hamstrings, core]
+  name: {en: "Step-Up", zh: "登阶（蹬台阶/蹬椅子）"}
+  aka: {en: ["box step-up"], zh: ["箱式登阶"]}
+  one_liner: {en: "A single-leg squat you scale with step height - use a low step to start, then progress to a chair seat.", zh: "靠台阶高度调整难度的单腿深蹲动作，先用矮台阶起步，进阶再换成椅子座面高度。"}
+  how_to:
+    en:
+      - "Stand facing a stable chair or step."
+      - "Place one whole foot flat on the surface."
+      - "Drive through that foot to stand up on the step, without pushing off the trailing leg."
+      - "Step back down under control and repeat, or switch legs."
+    zh:
+      - "面向稳固的椅子或台阶站好。"
+      - "整只脚平放在踏面上。"
+      - "用这只脚发力站上台阶，不要靠后侧腿蹬地借力。"
+      - "有控制地退回地面，重复动作或换腿。"
+  cues_good:
+    en: ["Front knee tracks over the foot, not caving in", "Weight stays on the stepping foot, trailing leg is light"]
+    zh: ["前膝方向跟脚尖一致，不内扣", "重量落在踏台的那只脚，后腿几乎不发力"]
+  red_flags:
+    - signal: {en: "Front-of-knee ache that shows up the next day", zh: "膝前酸痛，第二天还在"}
+      action: {en: "Drop to a lower step and rebuild the height gradually", zh: "换成更低的台阶，逐步加高"}
+  constraints: [knee.pain_free_range]
+  media:
+    kind: video
+    url: "https://www.youtube.com/results?search_query=step+up+exercise+form"
+    label: {en: "Search: step-up form", zh: "搜索：登阶动作示范"}
+  rest_sec: 75

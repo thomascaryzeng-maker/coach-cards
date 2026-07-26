@@ -1,0 +1,56 @@
+# Worked example 1 - built from fixtures/profile-shoulder-gym.yaml.
+#
+# Three days, upper-body priority, legs spread across all three so nothing is
+# trained only once a week. Overhead pressing and dips are absent by design:
+# this shoulder pinches there, and the plan trains the same muscles by other
+# routes rather than negotiating with it.
+schema_version: 1
+profile: fixtures/profile-shoulder-gym.yaml
+locale: en
+units: kg
+split: ABC
+
+sessions:
+  - id: day_a
+    name: "A - Press & pull"
+    subtitle: "Chest, lats, quads"
+    hard_stop:
+      60: "At minute 50, skip straight to the plank whatever you are on"
+      90: "At minute 78, skip straight to the plank"
+    items:
+      - {ref: band_pull_apart, tier: 40, slot: warmup, sets: 2, reps: "15", rest_sec: 45}
+      - {ref: barbell_bench_press, tier: 40, slot: main, sets: 4, reps: "6-8", rest_sec: 180, rir: "1-2 left on the first three sets"}
+      - {ref: lat_pulldown_neutral_grip, tier: 40, slot: compound, sets: 4, reps: "8-10", rest_sec: 150}
+      - {ref: db_goblet_squat, tier: 60, slot: compound, sets: 3, reps: "10", rest_sec: 150}
+      - {ref: cable_chest_fly, tier: 90, slot: isolation, sets: 3, reps: "12", rest_sec: 90}
+      - {ref: dumbbell_lateral_raise, tier: 90, slot: isolation, sets: 3, reps: "12-15", rest_sec: 60}
+      - {ref: front_plank, tier: 40, slot: core, sets: 3, reps: "40s", rest_sec: 45}
+
+  - id: day_b
+    name: "B - Hinge & row"
+    subtitle: "Hamstrings, glutes, back"
+    hard_stop:
+      60: "At minute 50, skip straight to the Pallof press"
+      90: "At minute 78, skip straight to the Pallof press"
+    items:
+      - {ref: leg_swings, tier: 40, slot: warmup, sets: 2, reps: "10 each side", rest_sec: 30}
+      - {ref: dumbbell_romanian_deadlift, tier: 40, slot: main, sets: 4, reps: "8-10", rest_sec: 180, rir: "2 left - this one is about the hinge, not the number"}
+      - {ref: barbell_row, tier: 40, slot: compound, sets: 4, reps: "8", rest_sec: 150}
+      - {ref: leg_press, tier: 60, slot: compound, sets: 3, reps: "10-12", rest_sec: 150}
+      - {ref: seated_leg_curl, tier: 90, slot: isolation, sets: 3, reps: "10-12", rest_sec: 90}
+      - {ref: pallof_press, tier: 40, slot: core, sets: 3, reps: "10 each side", rest_sec: 45}
+
+  - id: day_c
+    name: "C - Press & pull, again"
+    subtitle: "Upper chest, back, single-leg work"
+    hard_stop:
+      60: "At minute 50, skip straight to the dead bug"
+      90: "At minute 78, skip straight to the dead bug"
+    items:
+      - {ref: band_face_pull, tier: 40, slot: warmup, sets: 2, reps: "15", rest_sec: 45}
+      - {ref: incline_chest_press_machine, tier: 40, slot: main, sets: 4, reps: "8-10", rest_sec: 180}
+      - {ref: seated_cable_row, tier: 40, slot: compound, sets: 4, reps: "8-10", rest_sec: 150}
+      - {ref: walking_lunge_dumbbell, tier: 60, slot: compound, sets: 3, reps: "10 each leg", rest_sec: 150}
+      - {ref: dumbbell_lateral_raise, tier: 60, slot: isolation, sets: 3, reps: "12-15", rest_sec: 60}
+      - {ref: cable_triceps_pushdown, tier: 90, slot: isolation, sets: 3, reps: "12", rest_sec: 75}
+      - {ref: dead_bug, tier: 40, slot: core, sets: 3, reps: "8 each side", rest_sec: 45}

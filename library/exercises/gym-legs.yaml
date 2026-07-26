@@ -1,0 +1,544 @@
+- id: barbell_back_squat
+  batch: gym-2
+  source: authored
+  environments: [gym]
+  equipment: [barbell, squat_rack]
+  slot: compound
+  tags: [squat, loaded, knee_stress, deep_knee_flexion, lumbar_stress]
+  muscles:
+    primary: [quads, glutes]
+    secondary: [hamstrings, core]
+  name: {en: "Barbell Back Squat", zh: "杠铃深蹲"}
+  aka: {en: ["back squat"], zh: ["深蹲"]}
+  one_liner: {en: "Bar on your back, sit between your hips, stand it back up.", zh: "杠铃压背，髋部之间坐下去，再站起来。"}
+  how_to:
+    en:
+      - "Set the bar across your traps, not your neck."
+      - "Brace your core and unrack the bar with your feet shoulder-width."
+      - "Push your hips back and bend your knees to sit down between your legs."
+      - "Keep your chest up and drive through the whole foot to stand."
+      - "Lock out your hips and knees at the top."
+    zh:
+      - "杠铃架在斜方肌上，不要压在脖子上。"
+      - "收紧核心，双脚与肩同宽卸下杠铃。"
+      - "髋往后坐，屈膝下蹲到双腿之间。"
+      - "挺胸，全脚掌发力站起。"
+      - "顶部把髋和膝都伸直锁住。"
+  cues_good:
+    en: ["Knees track the same direction as your toes", "Weight stays over the middle of your foot the whole way down"]
+    zh: ["膝盖方向始终跟脚尖一致", "重心全程落在脚掌中部"]
+  red_flags:
+    - signal: {en: "Lower back rounds at the bottom of the squat", zh: "蹲到底时下背弓起"}
+      action: {en: "Stop a few inches higher and rebuild depth over the next few weeks", zh: "蹲浅几厘米停住，用接下来几周慢慢加深"}
+    - signal: {en: "Front-of-knee ache that's still there the next morning", zh: "膝盖前侧酸痛，第二天还在"}
+      action: {en: "Cut the load by 10-15% and shave off some depth for two sessions", zh: "减重10-15%，深度也减一点，练两次再评估"}
+  constraints: [knee.pain_free_range, knee.track_over_toes, lumbar.neutral_spine, general.stop_on_sharp_pain]
+  media:
+    kind: video
+    url: "https://www.youtube.com/results?search_query=barbell+back+squat+form"
+    label: {en: "Search: form demos", zh: "搜索：动作示范"}
+  rest_sec: 180
+
+- id: goblet_squat
+  batch: gym-2
+  source: authored
+  environments: [gym]
+  equipment: [dumbbell]
+  slot: main
+  tags: [squat, loaded, knee_stress, deep_knee_flexion]
+  muscles:
+    primary: [quads, glutes]
+    secondary: [core]
+  name: {en: "Goblet Squat", zh: "高脚杯深蹲"}
+  aka: {en: ["dumbbell squat"], zh: ["哑铃深蹲"]}
+  one_liner: {en: "Hold a dumbbell at your chest and squat between your knees.", zh: "哑铃抱在胸前，蹲到膝盖之间。"}
+  how_to:
+    en:
+      - "Hold one dumbbell vertically against your chest with both hands."
+      - "Set your feet just outside shoulder-width, toes turned out slightly."
+      - "Push your hips back and down, letting your elbows slide inside your knees."
+      - "Keep your torso upright and drive up through your heels."
+    zh:
+      - "双手竖抱一个哑铃，贴在胸前。"
+      - "双脚略比肩宽，脚尖略外展。"
+      - "髋往后往下坐，手肘自然滑进膝盖内侧。"
+      - "上身保持竖直，用脚跟发力站起。"
+  cues_good:
+    en: ["Elbows brush the inside of your knees at the bottom", "Dumbbell stays glued to your chest the whole rep"]
+    zh: ["蹲到底手肘轻碰膝盖内侧", "哑铃全程贴紧胸口"]
+  red_flags:
+    - signal: {en: "Heels lift off the floor near the bottom", zh: "接近蹲底时脚跟离地"}
+      action: {en: "Shorten the depth until your heels stay down, then rebuild it", zh: "先减浅深度让脚跟贴地，再慢慢找回深度"}
+    - signal: {en: "Sharp or catching pain on the inside of the knee", zh: "膝盖内侧刺痛或卡顿感"}
+      action: {en: "Widen your stance and turn your toes out a bit more before the next set", zh: "下一组把站距加宽、脚尖再外展一些"}
+  constraints: [knee.pain_free_range, knee.track_over_toes, general.stop_on_sharp_pain]
+  media:
+    kind: video
+    url: "https://www.youtube.com/results?search_query=goblet+squat+form"
+    label: {en: "Search: form demos", zh: "搜索：动作示范"}
+  rest_sec: 150
+
+- id: leg_press
+  batch: gym-2
+  source: authored
+  environments: [gym]
+  equipment: [leverage_machine]
+  slot: main
+  tags: [squat, loaded, knee_stress, deep_knee_flexion]
+  muscles:
+    primary: [quads, glutes]
+    secondary: [hamstrings]
+  name: {en: "Leg Press", zh: "腿举"}
+  one_liner: {en: "Feet on the platform, bend your knees to your chest, press back out.", zh: "脚踩踏板，屈膝到接近胸口，再蹬回去。"}
+  how_to:
+    en:
+      - "Set your feet shoulder-width on the platform, mid-foot under the load."
+      - "Release the safety and lower the platform under control."
+      - "Bend your knees toward your chest without your lower back lifting off the pad."
+      - "Press through your whole foot back to a soft lockout."
+    zh:
+      - "双脚与肩同宽踩在踏板上，脚掌中部对准发力点。"
+      - "松开保险，控制速度下放踏板。"
+      - "屈膝靠近胸口，注意下背不要离开靠垫。"
+      - "全脚掌发力蹬回，膝盖不要完全锁死。"
+  cues_good:
+    en: ["Lower back stays flat against the pad the whole set", "Knees track toward your pinky toes as they bend"]
+    zh: ["全程下背贴紧靠垫", "屈膝时膝盖朝小脚趾方向走"]
+  red_flags:
+    - signal: {en: "Lower back or hips lift off the pad at the bottom", zh: "蹲到底时下背或臀部离开靠垫"}
+      action: {en: "Stop the range a few inches higher until your back stays flat", zh: "行程减浅几厘米，直到下背能贴住为止"}
+    - signal: {en: "Front-of-knee pinch that lingers after the set", zh: "膝盖前侧夹痛，训练后还在"}
+      action: {en: "Drop the load by 15% and move your feet slightly higher on the platform", zh: "减重15%，脚在踏板上适当往上移"}
+  constraints: [knee.pain_free_range, knee.track_over_toes]
+  media:
+    kind: video
+    url: "https://www.youtube.com/results?search_query=leg+press+form"
+    label: {en: "Search: form demos", zh: "搜索：动作示范"}
+  rest_sec: 150
+
+- id: romanian_deadlift_barbell
+  batch: gym-2
+  source: authored
+  environments: [gym]
+  equipment: [barbell]
+  slot: compound
+  tags: [hinge, loaded, lumbar_stress]
+  muscles:
+    primary: [hamstrings, glutes]
+    secondary: [back]
+  name: {en: "Barbell Romanian Deadlift", zh: "杠铃罗马尼亚硬拉"}
+  aka: {en: ["RDL"], zh: ["RDL", "罗马尼亚硬拉"]}
+  one_liner: {en: "Push your hips back and lower the bar down your thighs, feel your hamstrings load.", zh: "髋往后推，杠铃贴着大腿下滑，感受腘绳肌被拉长。"}
+  how_to:
+    en:
+      - "Hold the bar at hip height with a shoulder-width grip."
+      - "Soften your knees slightly and keep them there the whole rep."
+      - "Push your hips straight back, keeping the bar dragging down your thighs."
+      - "Lower until you feel a firm hamstring stretch, then reverse by driving your hips forward."
+    zh:
+      - "杠铃提在髋部高度，与肩同宽握距。"
+      - "膝盖微屈，全程保持这个角度不变。"
+      - "髋直直往后推，杠铃贴着大腿下滑。"
+      - "下放到腘绳肌明显拉紧就停，然后推髋站起来。"
+  cues_good:
+    en: ["Bar stays in contact with your legs the whole way down", "You feel this in your hamstrings, not your lower back"]
+    zh: ["杠铃全程贴着腿下滑", "感觉在腘绳肌而不是下背"]
+  red_flags:
+    - signal: {en: "Lower back rounds as you reach the bottom", zh: "下放到底时下背弓起"}
+      action: {en: "Stop the descent a few inches higher and rebuild your range over a few weeks", zh: "下放幅度减小几厘米，用几周时间慢慢加回来"}
+    - signal: {en: "Pulling or sharp sensation in the lower back the next day", zh: "第二天下背有拉扯感或刺痛"}
+      action: {en: "Drop the load by 15-20% and keep the range where your back stayed flat", zh: "减重15-20%，只做背部能保持平直的那段幅度"}
+  constraints: [lumbar.neutral_spine, lumbar.hip_leads, general.stop_on_sharp_pain]
+  media:
+    kind: video
+    url: "https://www.youtube.com/results?search_query=barbell+romanian+deadlift+form"
+    label: {en: "Search: form demos", zh: "搜索：动作示范"}
+  rest_sec: 180
+
+- id: dumbbell_romanian_deadlift
+  batch: gym-2
+  source: authored
+  environments: [gym]
+  equipment: [dumbbell]
+  slot: main
+  tags: [hinge, loaded, lumbar_stress]
+  muscles:
+    primary: [hamstrings, glutes]
+    secondary: [back]
+  name: {en: "Dumbbell Romanian Deadlift", zh: "哑铃罗马尼亚硬拉"}
+  aka: {en: ["DB RDL"], zh: ["哑铃RDL"]}
+  one_liner: {en: "Dumbbells at your thighs, hinge back until your hamstrings load up.", zh: "哑铃贴大腿，髋往后折到腘绳肌拉紧。"}
+  how_to:
+    en:
+      - "Hold a dumbbell in each hand in front of your thighs."
+      - "Keep a slight bend in your knees and lock it in for the set."
+      - "Hinge your hips back, letting the dumbbells slide down your legs."
+      - "Stop when your hamstrings feel a firm stretch, then drive your hips forward to stand."
+    zh:
+      - "双手各持一个哑铃，放在大腿前侧。"
+      - "膝盖保持轻微弯曲，整组固定这个角度。"
+      - "髋往后折叠，哑铃贴腿下滑。"
+      - "腘绳肌拉紧就停，推髋站直。"
+  cues_good:
+    en: ["Dumbbells trace a straight line down your legs", "Your shins stay roughly vertical the whole rep"]
+    zh: ["哑铃沿腿部走直线下滑", "小腿全程基本保持竖直"]
+  red_flags:
+    - signal: {en: "You feel this more in your lower back than your hamstrings", zh: "感觉更多在下背而不是腘绳肌"}
+      action: {en: "Shorten the range and focus on pushing the hips back, not bending forward", zh: "缩小幅度，重点是推髋而不是弯腰"}
+    - signal: {en: "Lower back tightness that shows up hours after training", zh: "训练后几小时下背发紧"}
+      action: {en: "Drop to a lighter pair of dumbbells and rebuild the range gradually", zh: "换轻一档的哑铃，幅度慢慢往回加"}
+  constraints: [lumbar.neutral_spine, lumbar.hip_leads]
+  media:
+    kind: video
+    url: "https://www.youtube.com/results?search_query=dumbbell+romanian+deadlift+form"
+    label: {en: "Search: form demos", zh: "搜索：动作示范"}
+  rest_sec: 150
+
+- id: hip_thrust_barbell
+  batch: gym-2
+  source: authored
+  environments: [gym]
+  equipment: [barbell, bench]
+  slot: compound
+  tags: [hinge, loaded, lumbar_stress]
+  muscles:
+    primary: [glutes]
+    secondary: [hamstrings]
+  name: {en: "Barbell Hip Thrust", zh: "杠铃臀桥"}
+  aka: {en: ["hip thrust"], zh: ["臀推"]}
+  one_liner: {en: "Shoulders on the bench, bar over your hips, drive up until your body's a straight line.", zh: "肩靠在卧凳上，杠铃压在髋上，往上顶到身体成一条直线。"}
+  how_to:
+    en:
+      - "Sit on the floor with your upper back against a bench and the bar rolled over your hips."
+      - "Plant your feet flat, roughly shin-vertical at the top."
+      - "Drive through your heels and squeeze your glutes to lift your hips up."
+      - "Stop when your body forms a straight line from shoulders to knees, then lower under control."
+    zh:
+      - "坐在地上，上背靠住卧凳，杠铃滚到髋部上方。"
+      - "双脚踩实，顶点时小腿大致竖直。"
+      - "脚跟发力，夹紧臀部把髋顶起来。"
+      - "顶到肩到膝成一条直线就停，再控制着放下来。"
+  cues_good:
+    en: ["You feel this in your glutes squeezing hard at the top, not your lower back arching", "Ribs stay down instead of flaring at lockout"]
+    zh: ["顶点时感觉是臀部夹紧发力，不是下背在弓", "顶点肋骨内收，不要外翻"]
+  red_flags:
+    - signal: {en: "Lower back arches hard to reach the top", zh: "为了顶到位下背用力过度前凹"}
+      action: {en: "Stop a couple inches short of full lockout and squeeze glutes instead of arching", zh: "顶点少顶几厘米，靠夹臀而不是弓背去补"}
+    - signal: {en: "The bar leaves a bruise or sharp pinch across your hip crease", zh: "杠铃在髋褶处压出瘀青或明显刺痛"}
+      action: {en: "Add a thick pad or folded mat under the bar and drop the load one increment", zh: "杠铃下垫厚护垫，重量退一档"}
+  constraints: [lumbar.neutral_spine, general.stop_on_sharp_pain]
+  media:
+    kind: video
+    url: "https://www.youtube.com/results?search_query=barbell+hip+thrust+form"
+    label: {en: "Search: form demos", zh: "搜索：动作示范"}
+  rest_sec: 180
+
+- id: walking_lunge_dumbbell
+  batch: gym-2
+  source: authored
+  environments: [gym]
+  equipment: [dumbbell]
+  slot: main
+  tags: [lunge, loaded, knee_stress, deep_knee_flexion]
+  muscles:
+    primary: [quads, glutes]
+    secondary: [hamstrings, core]
+  name: {en: "Dumbbell Walking Lunge", zh: "哑铃行走箭步蹲"}
+  aka: {en: ["walking lunge"], zh: ["行走弓步"]}
+  one_liner: {en: "Dumbbells at your sides, step forward into a lunge, then drive up into the next step.", zh: "哑铃垂在体侧，向前跨步下蹲，站起再迈下一步。"}
+  how_to:
+    en:
+      - "Hold a dumbbell in each hand, arms hanging at your sides."
+      - "Step forward and lower your back knee straight down toward the floor."
+      - "Keep your front shin close to vertical at the bottom."
+      - "Drive through your front heel to stand tall, then step the back leg through into the next lunge."
+    zh:
+      - "双手各持一个哑铃，自然垂在体侧。"
+      - "向前跨一步，后膝垂直往下降。"
+      - "下蹲到底时前脚小腿基本竖直。"
+      - "前脚跟发力站起，后腿向前迈出接下一步。"
+  cues_good:
+    en: ["Back knee lightly kisses the floor, doesn't slam it", "Torso stays tall instead of leaning forward"]
+    zh: ["后膝轻碰地面而不是撞地", "上身保持直立不前倾"]
+  red_flags:
+    - signal: {en: "Front knee drifts way past your toes and wobbles side to side", zh: "前膝明显超过脚尖并左右晃动"}
+      action: {en: "Shorten your stride and drop the dumbbells one size until it's stable", zh: "缩短步幅，哑铃减轻一档直到稳住"}
+    - signal: {en: "Front-of-knee ache that's still there the next morning", zh: "膝盖前侧酸痛，第二天还没消"}
+      action: {en: "Cut the depth by a third and hold that for the next couple sessions", zh: "深度减少三分之一，保持这个深度练两次"}
+  constraints: [knee.pain_free_range, knee.track_over_toes]
+  media:
+    kind: video
+    url: "https://www.youtube.com/results?search_query=dumbbell+walking+lunge+form"
+    label: {en: "Search: form demos", zh: "搜索：动作示范"}
+  rest_sec: 150
+
+- id: bulgarian_split_squat
+  batch: gym-2
+  source: authored
+  environments: [gym]
+  equipment: [dumbbell, bench]
+  slot: main
+  tags: [lunge, loaded, knee_stress, deep_knee_flexion, hip_flexion_deep]
+  muscles:
+    primary: [quads, glutes]
+    secondary: [hamstrings]
+  name: {en: "Bulgarian Split Squat", zh: "保加利亚分腿蹲"}
+  aka: {en: ["rear-foot-elevated split squat"], zh: ["后脚抬高蹲"]}
+  one_liner: {en: "Back foot up on a bench, drop your back knee straight down, drive back up.", zh: "后脚踩在凳上，后膝垂直下降，再蹬回起点。"}
+  how_to:
+    en:
+      - "Rest the top of your back foot on a bench behind you, front foot a big step ahead."
+      - "Hold a dumbbell in each hand at your sides."
+      - "Lower your back knee straight down until your front thigh is close to parallel."
+      - "Drive through your front heel to stand back up."
+    zh:
+      - "后脚脚背搭在身后的凳子上，前脚向前跨一大步。"
+      - "双手各持一个哑铃放在体侧。"
+      - "后膝垂直下降，直到前腿大腿接近平行地面。"
+      - "前脚跟发力蹬回起始位置。"
+  cues_good:
+    en: ["Front knee tracks straight over your front foot, not caving in", "Most of the work stays in your front leg, back leg is just for balance"]
+    zh: ["前膝方向对准前脚，不内扣", "主要发力在前腿，后腿只用来找平衡"]
+  red_flags:
+    - signal: {en: "Front knee caves inward as you push back up", zh: "站起时前膝往内扣"}
+      action: {en: "Move your front foot slightly wider and drop the dumbbells one increment", zh: "前脚站距稍微加宽，哑铃减轻一档"}
+    - signal: {en: "Front-of-hip pinch at the bottom of the descent", zh: "下降到底时髋前有夹挤感"}
+      action: {en: "Shorten the front step and stop a few inches higher on the descent", zh: "前脚步幅缩短，下降幅度也减浅一些"}
+  constraints: [knee.pain_free_range, knee.track_over_toes, hip.comfortable_depth]
+  media:
+    kind: video
+    url: "https://www.youtube.com/results?search_query=bulgarian+split+squat+form"
+    label: {en: "Search: form demos", zh: "搜索：动作示范"}
+  rest_sec: 150
+
+- id: leg_extension
+  batch: gym-2
+  source: authored
+  environments: [gym]
+  equipment: [leverage_machine]
+  slot: isolation
+  tags: [loaded, knee_stress]
+  muscles:
+    primary: [quads]
+  name: {en: "Leg Extension", zh: "坐姿腿屈伸"}
+  aka: {en: ["quad extension"], zh: ["腿屈伸"]}
+  one_liner: {en: "Sit in, hook your ankles under the pad, straighten your knees against the load.", zh: "坐进机器，脚踝勾住挡板，对抗阻力伸直膝盖。"}
+  how_to:
+    en:
+      - "Set the seat so your knees line up with the machine's pivot point."
+      - "Hook your ankles under the pad and grip the side handles."
+      - "Straighten your knees to lift the pad, pausing just short of full lockout."
+      - "Lower back down under control, don't let the stack slam."
+    zh:
+      - "调整座椅，让膝盖对准机器的转轴。"
+      - "脚踝勾住挡板，双手抓住侧边把手。"
+      - "伸直膝盖抬起挡板，快到锁死前停一下。"
+      - "控制速度放下，不要让配重片撞击。"
+  cues_good:
+    en: ["Motion stays smooth through the whole range, no jerking at the top", "You feel this squarely in the front of the thigh"]
+    zh: ["全程动作平顺，顶部不甩动", "感觉集中在大腿前侧"]
+  red_flags:
+    - signal: {en: "You yank the weight up using momentum instead of a smooth push", zh: "靠甩动借力而不是平稳发力"}
+      action: {en: "Drop the weight one plate and slow the lift to a two-second count", zh: "减一片配重，抬起用两秒的速度控制"}
+    - signal: {en: "Sharp pinch at the front of the knee near full lockout", zh: "接近伸直时膝盖前侧刺痛"}
+      action: {en: "Stop the top of the range a few degrees short of straight", zh: "顶部提前几度停住，不要完全伸直"}
+  constraints: [knee.pain_free_range]
+  media:
+    kind: video
+    url: "https://www.youtube.com/results?search_query=leg+extension+machine+form"
+    label: {en: "Search: form demos", zh: "搜索：动作示范"}
+  rest_sec: 75
+
+- id: seated_leg_curl
+  batch: gym-2
+  source: authored
+  environments: [gym]
+  equipment: [leverage_machine]
+  slot: isolation
+  tags: [loaded, knee_stress]
+  muscles:
+    primary: [hamstrings]
+    secondary: [calves]
+  name: {en: "Seated Leg Curl", zh: "坐姿腿弯举"}
+  aka: {en: ["hamstring curl"], zh: ["腘绳肌弯举"]}
+  one_liner: {en: "Sit in, pad above your ankles, curl your heels down and back under you.", zh: "坐进机器，挡板压在脚踝上方，把脚跟往下往后卷。"}
+  how_to:
+    en:
+      - "Set the seat and lap pad so your knees line up with the machine's pivot."
+      - "Rest your ankles on top of the lower pad."
+      - "Curl your heels down and back, squeezing your hamstrings at the bottom."
+      - "Return to the start under control, keeping tension the whole way."
+    zh:
+      - "调整座椅和大腿压板，让膝盖对准机器转轴。"
+      - "脚踝放在下方挡板上方。"
+      - "把脚跟往下往后卷，底部夹紧腘绳肌。"
+      - "控制速度回到起始位置，全程保持张力。"
+  cues_good:
+    en: ["Hips stay flat against the seat the whole set", "You feel this in the back of the thigh, not behind the knee"]
+    zh: ["全程臀部贴紧座椅", "感觉在大腿后侧而不是膝窝"]
+  red_flags:
+    - signal: {en: "Hips lift off the seat to help finish the curl", zh: "为了完成动作臀部离开座椅"}
+      action: {en: "Drop the weight one plate and reset your hips flat before each rep", zh: "减一片配重，每次动作前先把臀部坐平"}
+    - signal: {en: "Sharp pinch behind the knee at the bottom of the curl", zh: "卷到底时膝窝有刺痛感"}
+      action: {en: "Stop the range a few degrees short of full curl", zh: "卷曲幅度提前几度停住，不要卷到底"}
+  constraints: [knee.pain_free_range]
+  media:
+    kind: video
+    url: "https://www.youtube.com/results?search_query=seated+leg+curl+machine+form"
+    label: {en: "Search: form demos", zh: "搜索：动作示范"}
+  rest_sec: 75
+
+- id: standing_calf_raise
+  batch: gym-2
+  source: authored
+  environments: [gym]
+  equipment: [leverage_machine]
+  slot: isolation
+  tags: [loaded]
+  muscles:
+    primary: [calves]
+  name: {en: "Standing Calf Raise", zh: "站姿提踵"}
+  aka: {en: ["calf raise"], zh: ["提踵"]}
+  one_liner: {en: "Balls of your feet on the platform, rise up onto your toes, lower past level.", zh: "前脚掌踩在踏板上，踮起脚尖，再放低到脚跟低于踏板。"}
+  how_to:
+    en:
+      - "Set your shoulders under the pads and the balls of your feet on the platform edge."
+      - "Let your heels drop below the platform for a full stretch."
+      - "Push through the balls of your feet to rise as high onto your toes as you can."
+      - "Pause briefly at the top, then lower back down under control."
+    zh:
+      - "肩膀顶住压垫，前脚掌踩在踏板边缘。"
+      - "脚跟往下沉到踏板以下，充分拉伸。"
+      - "前脚掌发力，尽量踮到最高点。"
+      - "顶部稍停，再控制速度放下。"
+  cues_good:
+    en: ["You feel a full stretch at the bottom and a hard squeeze at the top", "Knees stay soft and still, the ankle does the work"]
+    zh: ["底部有明显拉伸感，顶部有强烈收紧感", "膝盖保持微屈不晃动，主要靠脚踝发力"]
+  red_flags:
+    - signal: {en: "You bounce out of the bottom instead of pausing", zh: "底部靠反弹借力而不是停顿"}
+      action: {en: "Add a full one-second pause at the bottom of every rep", zh: "每次底部都停顿满一秒再上"}
+    - signal: {en: "Sharp pain in the Achilles or calf that lingers after the set", zh: "跟腱或小腿刺痛，训练后还没消"}
+      action: {en: "Cut the range so heels don't drop as low, and drop the load one plate", zh: "减小下沉幅度，重量减一片"}
+  constraints: [general.stop_on_sharp_pain]
+  media:
+    kind: video
+    url: "https://www.youtube.com/results?search_query=standing+calf+raise+machine+form"
+    label: {en: "Search: form demos", zh: "搜索：动作示范"}
+  rest_sec: 60
+
+- id: cable_pull_through
+  batch: gym-2
+  source: authored
+  environments: [gym]
+  equipment: [cable_machine]
+  slot: main
+  tags: [hinge, loaded, lumbar_stress]
+  muscles:
+    primary: [glutes, hamstrings]
+    secondary: [back]
+  name: {en: "Cable Pull-Through", zh: "绳索直腿硬拉（Pull-Through）"}
+  aka: {en: ["pull-through"], zh: ["绳索拉髋"]}
+  one_liner: {en: "Rope between your legs, hinge forward, drive your hips through to stand.", zh: "绳索夹在腿间，髋往后折，再推髋站直。"}
+  how_to:
+    en:
+      - "Face away from a low cable with the rope handle between your legs."
+      - "Walk out until there's tension, feet shoulder-width."
+      - "Hinge at your hips, letting the rope pull back between your legs as you reach toward the floor."
+      - "Drive your hips forward and squeeze your glutes to stand tall."
+    zh:
+      - "背对低位滑轮，绳索把手夹在两腿之间。"
+      - "向前走出直到绳索有张力，双脚与肩同宽。"
+      - "髋部往后折叠，绳索随之被拉向腿后方，同时身体前倾。"
+      - "推髋向前，夹紧臀部站直。"
+  cues_good:
+    en: ["Knees stay soft and barely move, the hips do the folding", "You feel the squeeze in your glutes at the top, not your lower back"]
+    zh: ["膝盖基本不动，全靠髋部折叠", "顶部感觉是臀部夹紧，不是下背发力"]
+  red_flags:
+    - signal: {en: "Lower back rounds as you reach toward the floor", zh: "身体前倾时下背弓起"}
+      action: {en: "Stop the forward reach a few inches higher and rebuild range gradually", zh: "前倾幅度减小几厘米，慢慢往回加"}
+    - signal: {en: "Lower back tightness that shows up the next day", zh: "第二天下背发紧"}
+      action: {en: "Drop the cable weight one setting and keep knees softer through the hinge", zh: "绳索重量减一档，折叠时膝盖保持更放松"}
+  constraints: [lumbar.neutral_spine, lumbar.hip_leads]
+  media:
+    kind: video
+    url: "https://www.youtube.com/results?search_query=cable+pull+through+form"
+    label: {en: "Search: form demos", zh: "搜索：动作示范"}
+  rest_sec: 150
+
+- id: farmer_carry
+  batch: gym-2
+  source: authored
+  environments: [gym]
+  equipment: [dumbbell]
+  slot: compound
+  tags: [carry, loaded, lumbar_stress]
+  muscles:
+    primary: [core, traps, forearms]
+    secondary: [glutes]
+  name: {en: "Farmer Carry", zh: "农夫行走"}
+  aka: {en: ["farmer's walk"], zh: ["农夫行走"]}
+  one_liner: {en: "Pick up something heavy in each hand and walk without letting your posture break.", zh: "双手各提一个重物，走起来但姿态不能垮。"}
+  how_to:
+    en:
+      - "Pick up a heavy dumbbell in each hand using a hip hinge, not a rounded back."
+      - "Stand tall with your shoulders back and core braced."
+      - "Walk at a controlled pace, taking normal-length steps."
+      - "Set the weights down with control at the end of the distance, hinging at the hips again."
+    zh:
+      - "用髋铰链而不是弓背的方式，双手各提起一个哑铃。"
+      - "站直，肩膀后收，核心收紧。"
+      - "以稳定的步伐行走，步幅正常。"
+      - "到终点时同样用髋铰链的方式，控制着把重物放下。"
+  cues_good:
+    en: ["Shoulders stay level and back, no shrugging or leaning to one side", "Your ribs stay stacked over your hips the whole walk"]
+    zh: ["肩膀保持水平后收，不耸肩不偏向一侧", "全程肋骨对齐在髋部正上方"]
+  red_flags:
+    - signal: {en: "You start leaning to one side or your steps get short and shuffling", zh: "开始向一侧倾斜，或步子变短变碎"}
+      action: {en: "Drop to a lighter pair of dumbbells and reset your posture before continuing", zh: "换轻一档的哑铃，重新站直再继续"}
+    - signal: {en: "Lower back tightness or ache that shows up during or after the carry", zh: "行走中或之后下背发紧或酸痛"}
+      action: {en: "Cut the distance in half and drop the load until your back stays quiet", zh: "距离减半，重量减到下背不叫为止"}
+  constraints: [lumbar.neutral_spine, general.stop_on_sharp_pain]
+  media:
+    kind: video
+    url: "https://www.youtube.com/results?search_query=farmer+carry+form"
+    label: {en: "Search: form demos", zh: "搜索：动作示范"}
+  rest_sec: 150
+
+- id: back_extension_45_degree
+  batch: gym-2
+  source: authored
+  environments: [gym]
+  equipment: [glute_ham_bench]
+  slot: main
+  tags: [hinge, loaded, lumbar_stress]
+  muscles:
+    primary: [hamstrings, glutes]
+    secondary: [back]
+  name: {en: "45-Degree Back Extension", zh: "45度背屈伸"}
+  aka: {en: ["hyperextension"], zh: ["罗马椅背屈伸"]}
+  one_liner: {en: "Hips on the pad, fold forward at the hips, then squeeze your glutes to come back up.", zh: "髋部靠在垫上，从髋部前折，再夹臀立起来。"}
+  how_to:
+    en:
+      - "Set your hips on the pad with the edge just below your hip crease."
+      - "Cross your arms over your chest or hold a plate against it."
+      - "Fold forward from your hips, keeping your lower back's natural arch."
+      - "Squeeze your glutes and hamstrings to raise your torso back to a straight line."
+    zh:
+      - "髋部靠在垫子上，垫子边缘刚好在髋褶下方。"
+      - "双手抱胸，或抱一片杠铃片增加负重。"
+      - "从髋部前折，下背保持自然的前凹弧度。"
+      - "夹紧臀部和腘绳肌，把上身立起到一条直线。"
+  cues_good:
+    en: ["Your lower back holds its natural arch through the whole rep", "The lift comes from squeezing your glutes, not yanking with your back"]
+    zh: ["全程下背保持自然弧度", "站起靠夹臀发力，不是靠腰硬拽"]
+  red_flags:
+    - signal: {en: "Lower back rounds at the bottom of the fold", zh: "前折到底时下背弓起"}
+      action: {en: "Stop the fold a few inches higher and drop any added weight", zh: "前折幅度减小几厘米，先去掉负重"}
+    - signal: {en: "Sharp pain or a pulling feeling in the lower back after the set", zh: "训练后下背刺痛或有拉扯感"}
+      action: {en: "Rebuild the range from the top down over a few sessions before adding weight back", zh: "从顶部小幅度开始重新练几次，再加回负重"}
+  constraints: [lumbar.neutral_spine, lumbar.no_loaded_end_flexion, general.stop_on_sharp_pain]
+  media:
+    kind: video
+    url: "https://www.youtube.com/results?search_query=45+degree+back+extension+form"
+    label: {en: "Search: form demos", zh: "搜索：动作示范"}
+  rest_sec: 150

@@ -1,0 +1,26 @@
+# Build output — never committed, always regenerated from plan.yaml
+build/
+dist/
+
+# Exercise animation GIFs are © Gym visual and licensed for local use only.
+# They are fetched to the user's machine by scripts/fetch_media.py and must
+# NEVER enter this repository. See references/media.md.
+media/
+*.gif
+*.png
+*.jpg
+*.jpeg
+*.webp
+*.mp4
+
+# Publish target is generated once and reused forever (see scripts/publish.sh)
+.coach-publish
+
+# User data — a real profile/plan belongs to the user, not to this repo
+profile.yaml
+plan.yaml
+
+__pycache__/
+*.pyc
+.DS_Store
+.venv/

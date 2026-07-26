@@ -1,0 +1,659 @@
+- id: db_floor_press
+  batch: home-1
+  source: authored
+  environments: [home_dumbbell]
+  equipment: [dumbbell]
+  slot: compound
+  tags: [push, loaded, shoulder_stress]
+  muscles:
+    primary: [chest]
+    secondary: [triceps, delts_front]
+  name: {en: "Dumbbell Floor Press", zh: "哑铃地板卧推"}
+  one_liner: {en: "A bench-free press where the floor caps your range and removes the need for a spotter.", zh: "不用卧推凳的卧推，地面帮你限位，也不需要人保护。"}
+  how_to:
+    en:
+      - "Lie on your back on the floor with knees bent and feet flat."
+      - "Hold a dumbbell in each hand at chest height, elbows resting on the floor."
+      - "Press both dumbbells straight up until your arms are almost locked out."
+      - "Lower with control until your upper arms touch the floor, then pause."
+      - "Repeat for the set without bouncing the elbows off the floor."
+    zh:
+      - "仰卧在地上，屈膝，双脚踩地。"
+      - "双手各持一只哑铃放在胸侧，大臂贴地。"
+      - "把两只哑铃向上推起，手臂接近伸直。"
+      - "缓慢下放，直到大臂碰到地面，稍作停顿。"
+      - "重复动作，大臂碰地时不要借力弹起。"
+  cues_good:
+    en:
+      - "Elbows touch down softly, not a bounce."
+      - "Wrists stay stacked over the elbows the whole way up."
+    zh:
+      - "大臂轻轻碰地，不是砸地弹起。"
+      - "整个推起过程手腕都在肘部正上方。"
+  red_flags:
+    - signal: {en: "Front-of-shoulder pinch or catch as the elbows near the floor", zh: "大臂接近地面时肩前侧有夹挤或卡顿感"}
+      action: {en: "Stop the descent an inch higher and drop the weight until it's clean", zh: "下放时提前一拳停住，并减重直到动作顺畅"}
+    - signal: {en: "You can't press the dumbbells back to your chest to sit up afterward", zh: "组后没法把哑铃推回胸口坐起来"}
+      action: {en: "Choose a weight you can roll up from unassisted, or lower the dumbbells to your thighs one at a time before sitting up", zh: "选一个能自己收回坐起的重量，或者先把哑铃逐个放到大腿上再坐起"}
+  constraints: [shoulder.moderate_rom]
+  media:
+    kind: video
+    url: "https://www.youtube.com/results?search_query=dumbbell+floor+press+form"
+    label: {en: "Search: form demos", zh: "搜索：动作示范"}
+  rest_sec: 135
+
+- id: db_single_arm_row
+  batch: home-1
+  source: authored
+  environments: [home_dumbbell]
+  equipment: [dumbbell, chair]
+  slot: compound
+  tags: [pull, loaded, lumbar_stress]
+  muscles:
+    primary: [back, lats]
+    secondary: [biceps, delts_rear]
+  name: {en: "Dumbbell Single-Arm Row (Chair-Supported)", zh: "哑铃单臂划船（手扶椅子）"}
+  one_liner: {en: "Brace one hand on a chair and row the dumbbell straight to your hip, back flat the whole time.", zh: "一手扶椅子撑稳身体，把哑铃直线拉向髋部，全程背部平直。"}
+  how_to:
+    en:
+      - "Place one hand and same-side knee on a stable chair seat, other foot flat on the floor."
+      - "Let the dumbbell hang straight down from the free hand, arm fully extended."
+      - "Pull the dumbbell up to your hip, leading with the elbow close to your body."
+      - "Pause briefly at the top, then lower under control to a full stretch."
+      - "Finish the set, then switch sides."
+    zh:
+      - "一手和同侧膝盖放在稳固的椅子上，另一只脚踩地。"
+      - "另一只手自然下垂持哑铃，手臂完全伸直。"
+      - "把哑铃拉向髋部，肘部贴近身体带动发力。"
+      - "顶点稍作停顿，再缓慢下放到手臂完全伸直。"
+      - "做完这组后换边。"
+  cues_good:
+    en:
+      - "Shoulder blade slides back before the arm bends."
+      - "Torso stays parallel to the floor, no rotation."
+    zh:
+      - "手臂弯曲前肩胛先后收。"
+      - "躯干始终与地面平行，不旋转。"
+  red_flags:
+    - signal: {en: "Lower back rounds or you twist through the ribs to finish the pull", zh: "为了完成划船下背弓起或肋部旋转"}
+      action: {en: "Drop the weight and shorten the range until the torso stays still", zh: "减重并缩小行程，直到躯干保持静止"}
+    - signal: {en: "The chair wobbles or slides as you row", zh: "划船时椅子晃动或滑动"}
+      action: {en: "Brace the chair against a wall or swap to a sturdier support before adding more weight", zh: "把椅子顶到墙边固定，或换更稳的支撑物，再考虑加重"}
+  constraints: [lumbar.hip_leads]
+  media:
+    kind: video
+    url: "https://www.youtube.com/results?search_query=dumbbell+single+arm+row+form"
+    label: {en: "Search: form demos", zh: "搜索：动作示范"}
+  rest_sec: 120
+
+- id: db_goblet_squat
+  batch: home-1
+  source: authored
+  environments: [home_dumbbell]
+  equipment: [dumbbell]
+  slot: compound
+  tags: [squat, loaded, knee_stress]
+  muscles:
+    primary: [quads, glutes]
+    secondary: [core, adductors]
+  name: {en: "Dumbbell Goblet Squat", zh: "哑铃高脚杯深蹲"}
+  one_liner: {en: "Hold one dumbbell at your chest and squat between your knees like sitting toward a chair.", zh: "哑铃抱在胸前，像坐向椅子一样蹲到两膝之间。"}
+  how_to:
+    en:
+      - "Hold one dumbbell vertically against your chest with both hands."
+      - "Stand with feet shoulder-width apart, toes turned slightly out."
+      - "Sit your hips back and down, keeping the dumbbell close to your chest."
+      - "Squat as deep as stays comfortable, then drive through your feet to stand."
+      - "Keep your chest up the whole way down and up."
+    zh:
+      - "双手竖抱一只哑铃贴在胸前。"
+      - "双脚与肩同宽站立，脚尖略外展。"
+      - "髋部向后向下坐，哑铃始终贴近胸口。"
+      - "蹲到不难受的深度，然后蹬地站起。"
+      - "全程保持挺胸，不要弓背。"
+  cues_good:
+    en:
+      - "Knees track in the same direction as your toes."
+      - "Heels stay flat on the floor throughout."
+    zh:
+      - "膝盖始终朝脚尖方向移动。"
+      - "全程脚跟贴地不离地。"
+  red_flags:
+    - signal: {en: "Front-of-knee ache during the set or the next morning", zh: "训练中或次日出现膝前酸痛"}
+      action: {en: "Cut depth by a third and hold this weight for two more sessions before going deeper", zh: "把深度减少三分之一，同重量再练两次后再加深"}
+    - signal: {en: "Heels lift or knees cave inward at the bottom", zh: "蹲到底时脚跟离地或膝盖内扣"}
+      action: {en: "Widen your stance, drop the weight, and squat only to a chair seat's height until it's stable", zh: "加宽站距、减重，蹲到椅子座面高度直到动作稳定"}
+  constraints: [knee.pain_free_range, knee.track_over_toes]
+  media:
+    kind: video
+    url: "https://www.youtube.com/results?search_query=dumbbell+goblet+squat+form"
+    label: {en: "Search: form demos", zh: "搜索：动作示范"}
+  rest_sec: 120
+
+- id: db_romanian_deadlift
+  batch: home-1
+  source: authored
+  environments: [home_dumbbell]
+  equipment: [dumbbell]
+  slot: compound
+  tags: [hinge, loaded, lumbar_stress]
+  muscles:
+    primary: [hamstrings, glutes]
+    secondary: [back]
+  name: {en: "Dumbbell Romanian Deadlift", zh: "哑铃罗马尼亚硬拉"}
+  one_liner: {en: "Hinge at the hips to lower the dumbbells along your shins while your back stays flat.", zh: "从髋部铰链下压，哑铃贴着小腿下滑，背部全程平直。"}
+  how_to:
+    en:
+      - "Stand holding a dumbbell in each hand in front of your thighs."
+      - "Soften your knees slightly and keep them there for the whole set."
+      - "Push your hips back and let the dumbbells slide down your shins."
+      - "Stop once you feel a stretch in your hamstrings or your back starts to round."
+      - "Drive your hips forward to stand back up."
+    zh:
+      - "站立，双手各持一只哑铃放在大腿前侧。"
+      - "膝盖微屈，整组保持这个屈膝角度不变。"
+      - "髋部向后推，哑铃贴着小腿下滑。"
+      - "感觉到腘绳肌拉伸或背部要弓起时就停住。"
+      - "髋部向前顶回，站直身体。"
+  cues_good:
+    en:
+      - "Dumbbells stay in contact with or close to your legs the whole rep."
+      - "Hips move first, knees barely bend further."
+    zh:
+      - "哑铃全程贴近或接触腿部。"
+      - "髋部先动，膝盖几乎不再多屈。"
+  red_flags:
+    - signal: {en: "Lower back rounds as the dumbbells pass the knees", zh: "哑铃下滑过膝盖时下背弓起"}
+      action: {en: "Stop the descent higher, keep the dumbbell path close to your shins, and drop the load", zh: "下滑时提前停住，让哑铃贴近小腿路径，并减重"}
+    - signal: {en: "A sharp ache in the back rather than a hamstring stretch", zh: "感觉到的是背部刺痛而不是腘绳肌拉伸感"}
+      action: {en: "Stop the set - this is not a range to push through, ease off and reset with less weight", zh: "立即停止这一组，不要硬撑，减重后重新开始"}
+  constraints: [lumbar.hip_leads, lumbar.neutral_spine]
+  media:
+    kind: video
+    url: "https://www.youtube.com/results?search_query=dumbbell+romanian+deadlift+form"
+    label: {en: "Search: form demos", zh: "搜索：动作示范"}
+  rest_sec: 135
+
+- id: db_split_squat
+  batch: home-1
+  source: authored
+  environments: [home_dumbbell]
+  equipment: [dumbbell]
+  slot: compound
+  tags: [lunge, loaded, knee_stress]
+  muscles:
+    primary: [quads, glutes]
+    secondary: [hamstrings]
+  name: {en: "Dumbbell Split Squat", zh: "哑铃静态分腿蹲"}
+  one_liner: {en: "Split your stance, drop straight down, and keep most of your weight on the front foot.", zh: "前后分腿站立，垂直下蹲，重心多落在前脚。"}
+  how_to:
+    en:
+      - "Hold a dumbbell in each hand at your sides and step one foot back into a long split stance."
+      - "Keep your torso upright and both feet pointing forward."
+      - "Bend both knees to lower straight down until your back knee nearly touches the floor."
+      - "Push through the front heel to stand back up."
+      - "Finish the set, then switch which foot is forward."
+    zh:
+      - "双手各持一只哑铃放体侧，一脚向后迈成前后分腿站姿。"
+      - "躯干保持直立，两脚脚尖都朝前。"
+      - "双膝弯曲垂直下蹲，直到后膝接近地面。"
+      - "前脚脚跟蹬地站起。"
+      - "做完这组后换另一只脚在前。"
+  cues_good:
+    en:
+      - "Front knee stays roughly over the front foot, not drifting far past the toes."
+      - "Torso stays tall instead of leaning forward."
+    zh:
+      - "前膝大致在前脚正上方，不明显超过脚尖。"
+      - "躯干保持直立，不向前倾倒。"
+  red_flags:
+    - signal: {en: "Front knee drifts well past the toes and the front-of-knee complains", zh: "前膝明显超过脚尖且膝前不适"}
+      action: {en: "Lengthen your stance so the front shin stays closer to vertical", zh: "拉长前后站距，让前小腿更接近垂直"}
+    - signal: {en: "The back knee is aching, not just the quad burning", zh: "后膝出现酸痛而不只是大腿发力的酸胀"}
+      action: {en: "Shorten how far the back knee drops and lighten the load for a few sessions", zh: "减小后膝下降幅度，减重练几次再恢复"}
+  constraints: [knee.pain_free_range]
+  media:
+    kind: video
+    url: "https://www.youtube.com/results?search_query=dumbbell+split+squat+form"
+    label: {en: "Search: form demos", zh: "搜索：动作示范"}
+  rest_sec: 120
+
+- id: db_chair_shoulder_press
+  batch: home-1
+  source: authored
+  environments: [home_dumbbell]
+  equipment: [dumbbell, chair]
+  slot: compound
+  tags: [push, loaded, overhead, shoulder_stress]
+  muscles:
+    primary: [delts_front]
+    secondary: [triceps, delts_side]
+  name: {en: "Dumbbell Seated Shoulder Press (Neutral Grip)", zh: "哑铃坐姿肩推（中立握，椅子）"}
+  one_liner: {en: "Sit tall on a chair and press the dumbbells straight up with palms facing each other.", zh: "坐直在椅子上，掌心相对，把哑铃垂直推向头顶。"}
+  how_to:
+    en:
+      - "Sit on a sturdy chair with your feet flat and back upright."
+      - "Hold a dumbbell in each hand at shoulder height, palms facing each other."
+      - "Press both dumbbells straight up without arching your lower back off the chair."
+      - "Stop just short of locking out your elbows at the top."
+      - "Lower with control back to shoulder height and repeat."
+    zh:
+      - "坐在稳固的椅子上，双脚踩地，背部挺直。"
+      - "双手各持一只哑铃举到肩部高度，掌心相对。"
+      - "垂直向上推起哑铃，下背不要离开椅背弓起。"
+      - "顶点手臂接近但不完全锁死。"
+      - "缓慢下放回肩部高度，重复动作。"
+  cues_good:
+    en:
+      - "Ribs stay down, no rib flare or back arch to finish the rep."
+      - "Dumbbells travel in a straight vertical line."
+    zh:
+      - "肋骨保持下沉，不靠挺腰完成动作。"
+      - "哑铃走一条垂直直线。"
+  red_flags:
+    - signal: {en: "Front-of-shoulder pinch as the dumbbells pass ear height", zh: "哑铃经过耳朵高度时肩前侧夹挤"}
+      action: {en: "Stop the press an inch short of lockout and bring the weight down", zh: "推举提前一拳停住不锁死，并减重"}
+    - signal: {en: "Lower back arches hard off the chair back to finish the rep", zh: "为完成动作下背明显离开椅背弓起"}
+      action: {en: "Sit forward on the chair, brace your core, and drop the weight until the back stays still", zh: "坐到椅子前部，收紧核心，减重直到背部保持不动"}
+  constraints: [shoulder.moderate_rom]
+  media:
+    kind: video
+    url: "https://www.youtube.com/results?search_query=dumbbell+seated+shoulder+press+neutral+grip+form"
+    label: {en: "Search: form demos", zh: "搜索：动作示范"}
+  rest_sec: 120
+
+- id: db_lateral_raise_home
+  batch: home-1
+  source: authored
+  environments: [home_dumbbell]
+  equipment: [dumbbell]
+  slot: isolation
+  tags: [push, loaded, shoulder_stress]
+  muscles:
+    primary: [delts_side]
+    secondary: [traps]
+  name: {en: "Dumbbell Lateral Raise", zh: "哑铃侧平举"}
+  one_liner: {en: "Raise both dumbbells out to the sides to shoulder height, leading with the elbows.", zh: "双臂向两侧抬起至肩高，肘部略高于手腕带动。"}
+  how_to:
+    en:
+      - "Stand holding a light dumbbell in each hand at your sides."
+      - "With a slight bend in the elbows, raise both arms out to the sides."
+      - "Stop once your hands reach roughly shoulder height."
+      - "Lower with control back to your sides."
+      - "Repeat without swinging your torso."
+    zh:
+      - "站立，双手各持一只轻哑铃放体侧。"
+      - "手肘微屈，双臂向两侧抬起。"
+      - "抬到大约肩部高度就停住。"
+      - "缓慢下放回体侧。"
+      - "重复动作，不要借助躯干摆动。"
+  cues_good:
+    en:
+      - "Hands stay slightly below elbow height throughout."
+      - "Shoulders stay down, no shrug at the top."
+    zh:
+      - "手的高度全程略低于肘部。"
+      - "肩膀保持下沉，顶点不耸肩。"
+  red_flags:
+    - signal: {en: "Shoulder pinches or catches at the top of the raise", zh: "抬到顶点肩部有夹挤或卡顿感"}
+      action: {en: "Stop a few inches lower and drop the weight", zh: "抬高幅度减少几公分并减重"}
+    - signal: {en: "You're swinging your torso or shrugging to get the dumbbells up", zh: "靠躯干晃动或耸肩才能把哑铃抬起"}
+      action: {en: "Slow the tempo and cut the weight in half until the raise is strict", zh: "放慢速度，重量减半直到动作干净不借力"}
+  constraints: [shoulder.moderate_rom]
+  media:
+    kind: video
+    url: "https://www.youtube.com/results?search_query=dumbbell+lateral+raise+form"
+    label: {en: "Search: form demos", zh: "搜索：动作示范"}
+  rest_sec: 60
+
+- id: db_hammer_curl
+  batch: home-1
+  source: authored
+  environments: [home_dumbbell]
+  equipment: [dumbbell]
+  slot: isolation
+  tags: [pull, loaded]
+  muscles:
+    primary: [biceps]
+    secondary: [forearms]
+  name: {en: "Dumbbell Hammer Curl", zh: "哑铃锤式弯举"}
+  one_liner: {en: "Curl the dumbbells up with palms facing each other the whole way, elbows pinned to your sides.", zh: "掌心相对全程弯举，肘部贴紧身体两侧。"}
+  how_to:
+    en:
+      - "Stand holding a dumbbell in each hand, palms facing your body."
+      - "Pin your elbows to your sides for the whole set."
+      - "Curl both dumbbells up toward your shoulders without letting the elbows drift forward."
+      - "Squeeze briefly at the top."
+      - "Lower with control to a full stretch and repeat."
+    zh:
+      - "站立，双手各持一只哑铃，掌心朝向身体。"
+      - "整组把肘部贴紧身体两侧。"
+      - "弯举哑铃向肩部靠近，肘部不要向前漂移。"
+      - "顶点稍作停顿发力。"
+      - "缓慢下放到手臂完全伸直，重复动作。"
+  cues_good:
+    en:
+      - "Elbows stay stacked under the shoulders the whole rep."
+      - "No backward lean to help the dumbbells up."
+    zh:
+      - "肘部全程保持在肩膀正下方。"
+      - "不靠后仰身体借力。"
+  red_flags:
+    - signal: {en: "Elbow aches rather than the biceps burning", zh: "肘部酸痛而不是二头肌发力的酸胀"}
+      action: {en: "Drop the weight and slow the lowering phase for a few sessions", zh: "减重并放慢下放速度，练几次再恢复"}
+    - signal: {en: "You're swinging your shoulders or leaning back to finish reps", zh: "靠晃肩或后仰身体才能完成动作"}
+      action: {en: "Brace against a wall or chair back and cut the weight", zh: "背靠墙或椅背固定身体，并减重"}
+  constraints: []
+  media:
+    kind: video
+    url: "https://www.youtube.com/results?search_query=dumbbell+hammer+curl+form"
+    label: {en: "Search: form demos", zh: "搜索：动作示范"}
+  rest_sec: 60
+
+- id: db_overhead_triceps_extension
+  batch: home-1
+  source: authored
+  environments: [home_dumbbell]
+  equipment: [dumbbell]
+  slot: isolation
+  tags: [push, loaded, overhead, shoulder_stress]
+  muscles:
+    primary: [triceps]
+    secondary: []
+  name: {en: "Dumbbell Overhead Triceps Extension", zh: "哑铃过顶臂屈伸"}
+  one_liner: {en: "Lower one dumbbell behind your head with elbows pointed forward, then press it back to full extension.", zh: "单手持哑铃举过头顶，肘部朝前下放，再伸直推回。"}
+  how_to:
+    en:
+      - "Sit or stand holding one dumbbell in both hands overhead, arms extended."
+      - "Keep your elbows pointed forward and close to your ears."
+      - "Lower the dumbbell behind your head by bending only at the elbows."
+      - "Stop once you feel a comfortable stretch in the back of your arms."
+      - "Press the dumbbell back up to full extension and repeat."
+    zh:
+      - "坐姿或站姿，双手合握一只哑铃举过头顶，手臂伸直。"
+      - "肘部朝前，贴近耳侧。"
+      - "只靠屈肘把哑铃下放到脑后。"
+      - "感觉到大臂后侧有舒适的拉伸感就停住。"
+      - "伸肘把哑铃推回最高点，重复动作。"
+  cues_good:
+    en:
+      - "Upper arms stay still, only the forearms move."
+      - "No pinch or catch as the elbows bend deeper."
+    zh:
+      - "大臂保持不动，只有前臂在动。"
+      - "肘部弯曲加深时没有夹挤或卡顿感。"
+  red_flags:
+    - signal: {en: "Shoulder pinches as the dumbbell drops behind the head", zh: "哑铃下放到脑后时肩部夹挤"}
+      action: {en: "Shorten the range to where it stays comfortable and drop the load", zh: "缩小下放幅度到舒适范围，并减重"}
+    - signal: {en: "Elbows flare out wide or ache on the way up", zh: "肘部向外张开或上举时酸痛"}
+      action: {en: "Keep the elbows pointed forward and tucked, and go lighter", zh: "肘部收紧朝前，并减重"}
+  constraints: [shoulder.moderate_rom, elbow.gradual_progression]
+  media:
+    kind: video
+    url: "https://www.youtube.com/results?search_query=dumbbell+overhead+triceps+extension+form"
+    label: {en: "Search: form demos", zh: "搜索：动作示范"}
+  rest_sec: 60
+
+- id: db_suitcase_carry
+  batch: home-1
+  source: authored
+  environments: [home_dumbbell]
+  equipment: [dumbbell]
+  slot: core
+  tags: [carry, loaded, lumbar_stress]
+  muscles:
+    primary: [core]
+    secondary: [forearms, traps]
+  name: {en: "Dumbbell Suitcase Carry", zh: "哑铃单侧农夫走"}
+  one_liner: {en: "Carry one dumbbell at your side like a suitcase and walk tall without leaning toward it.", zh: "单手像提行李箱一样拎哑铃行走，身体保持直立不侧倾。"}
+  how_to:
+    en:
+      - "Pick up one dumbbell in one hand and let it hang fully at your side."
+      - "Stand tall with shoulders level and core braced."
+      - "Walk forward in a straight line for the planned distance or time."
+      - "Resist leaning away from the loaded side as you walk."
+      - "Set the dumbbell down, rest, then repeat on the other side."
+    zh:
+      - "单手提起一只哑铃，让它自然垂在体侧。"
+      - "站直，双肩保持水平，核心收紧。"
+      - "沿直线向前行走完成设定的距离或时间。"
+      - "行走过程中不要向对侧倾斜身体。"
+      - "放下哑铃休息后换另一侧重复。"
+  cues_good:
+    en:
+      - "Shoulders stay level, no dip toward the loaded side."
+      - "Steps stay even and unhurried."
+    zh:
+      - "双肩保持水平，负重侧不下沉。"
+      - "步伐均匀，不急促。"
+  red_flags:
+    - signal: {en: "You're leaning away from the loaded side to counterbalance", zh: "为了平衡向对侧明显倾斜身体"}
+      action: {en: "Drop the weight until you can walk tall without tilting", zh: "减重直到能直立行走不倾斜"}
+    - signal: {en: "Lower back aches rather than the grip and core burning", zh: "下背酸痛而不是握力和核心的酸胀"}
+      action: {en: "Shorten the distance per set and brace harder before stepping off", zh: "缩短每组距离，起步前收紧核心更充分"}
+  constraints: [lumbar.neutral_spine]
+  media:
+    kind: video
+    url: "https://www.youtube.com/results?search_query=dumbbell+suitcase+carry+form"
+    label: {en: "Search: form demos", zh: "搜索：动作示范"}
+  rest_sec: 90
+
+- id: band_pull_apart
+  batch: home-1
+  source: authored
+  environments: [home_dumbbell]
+  equipment: [resistance_band]
+  slot: warmup
+  tags: [pull]
+  muscles:
+    primary: [delts_rear]
+    secondary: [traps]
+  name: {en: "Band Pull-Apart", zh: "弹力带扩胸拉伸"}
+  one_liner: {en: "Pull a light band apart at chest height, squeezing your shoulder blades together.", zh: "在胸前高度把弹力带拉开，挤压肩胛骨向中间靠拢。"}
+  how_to:
+    en:
+      - "Hold a light resistance band with both hands, arms straight out in front at chest height."
+      - "Keep your arms straight and pull the band apart by squeezing your shoulder blades together."
+      - "Bring the band to your chest, or as far as it comfortably goes."
+      - "Return with control to the starting position."
+      - "Repeat for the set without shrugging your shoulders."
+    zh:
+      - "双手握住一根轻阻力弹力带，手臂在胸前伸直。"
+      - "手臂保持伸直，挤压肩胛骨把带子向两侧拉开。"
+      - "拉到接近胸口，或拉到舒适的最大幅度。"
+      - "缓慢回到起始位置。"
+      - "重复动作，不要耸肩借力。"
+  cues_good:
+    en:
+      - "Shoulder blades do the work, not the arms swinging."
+      - "Shoulders stay down and away from your ears."
+    zh:
+      - "主要靠肩胛发力，不是手臂甩动。"
+      - "肩膀保持下沉，远离耳朵。"
+  red_flags:
+    - signal: {en: "Shoulders shrug up to pull the band apart", zh: "拉开带子时耸肩发力"}
+      action: {en: "Set the shoulder blades down first, then pull with a lighter band", zh: "先把肩胛下沉固定，再换更轻的带子拉动"}
+    - signal: {en: "The band slips from your grip and snaps back", zh: "带子从手中滑脱弹回"}
+      action: {en: "Check the wrap around your hands and slow the return on every rep", zh: "检查手上缠绕是否牢固，并放慢回收速度"}
+  constraints: []
+  media:
+    kind: video
+    url: "https://www.youtube.com/results?search_query=resistance+band+pull+apart+form"
+    label: {en: "Search: form demos", zh: "搜索：动作示范"}
+  rest_sec: 45
+
+- id: band_face_pull
+  batch: home-1
+  source: authored
+  environments: [home_dumbbell]
+  equipment: [resistance_band]
+  slot: warmup
+  tags: [pull]
+  muscles:
+    primary: [delts_rear, traps]
+    secondary: []
+  name: {en: "Band Face Pull", zh: "弹力带面拉"}
+  one_liner: {en: "Anchor the band at face height and pull it toward your face, elbows finishing high and wide.", zh: "弹力带固定在面部高度，向脸部拉动，肘部最终抬高外展。"}
+  how_to:
+    en:
+      - "Anchor the band to a door or sturdy point at roughly face height."
+      - "Hold both ends with arms extended toward the anchor."
+      - "Pull the band toward your face, leading with your elbows high and wide."
+      - "Finish with your hands near your ears and shoulder blades squeezed together."
+      - "Return with control to the start and repeat."
+    zh:
+      - "把弹力带固定在门或稳固支点上，高度大约在面部。"
+      - "双手握住带子两端，手臂朝支点方向伸直。"
+      - "把带子拉向脸部，肘部带动，抬高外展。"
+      - "拉到双手靠近耳侧，肩胛骨挤压到一起。"
+      - "缓慢回到起始位置，重复动作。"
+  cues_good:
+    en:
+      - "Elbows finish above shoulder height, not down by your ribs."
+      - "Neck stays relaxed, not craning forward to help."
+    zh:
+      - "肘部最终高于肩部，而不是压在肋侧。"
+      - "颈部保持放松，不前伸借力。"
+  red_flags:
+    - signal: {en: "Shoulders shrug or the neck strains to pull the band to the face", zh: "拉到脸部时耸肩或颈部紧张用力"}
+      action: {en: "Set the shoulders down first and use a lighter band", zh: "先把肩膀下沉，并换更轻的带子"}
+    - signal: {en: "Elbows drop low instead of staying near ear height", zh: "肘部下垂而不是保持在耳朵高度附近"}
+      action: {en: "Slow down and raise the elbows before pulling further", zh: "放慢速度，先抬高肘部再继续拉动"}
+  constraints: []
+  media:
+    kind: video
+    url: "https://www.youtube.com/results?search_query=resistance+band+face+pull+form"
+    label: {en: "Search: form demos", zh: "搜索：动作示范"}
+  rest_sec: 60
+
+- id: band_row
+  batch: home-1
+  source: authored
+  environments: [home_dumbbell]
+  equipment: [resistance_band, anchor_point]
+  slot: main
+  tags: [pull, loaded]
+  muscles:
+    primary: [back, lats]
+    secondary: [biceps]
+  name: {en: "Band Row (Anchored)", zh: "弹力带划船"}
+  one_liner: {en: "Anchor the band at chest height and row both handles to your ribs, elbows sliding straight back.", zh: "弹力带固定在胸部高度，双手拉向肋部，肘部直线向后。"}
+  how_to:
+    en:
+      - "Anchor the band to a door or sturdy point at chest height and step back until it's taut."
+      - "Hold one end in each hand with arms extended toward the anchor."
+      - "Pull both handles toward your ribs, keeping your elbows close to your body."
+      - "Squeeze your shoulder blades together at the end of the pull."
+      - "Return with control to full arm extension and repeat."
+    zh:
+      - "把弹力带固定在门或稳固支点上，高度约在胸部，向后退到带子绷紧。"
+      - "双手各握一端，手臂朝支点方向伸直。"
+      - "把两端拉向肋部，肘部贴近身体。"
+      - "拉到终点时挤压肩胛骨。"
+      - "缓慢伸直手臂回到起始位置，重复动作。"
+  cues_good:
+    en:
+      - "Torso stays still, the arms do the pulling."
+      - "Elbows travel straight back, not flaring wide."
+    zh:
+      - "躯干保持不动，靠手臂发力拉动。"
+      - "肘部直线向后，不向外甩开。"
+  red_flags:
+    - signal: {en: "Torso rocks back and forth to help the pull", zh: "靠躯干前后摇晃借力拉动"}
+      action: {en: "Brace against a wall or half-kneel, and drop to a lighter band", zh: "背靠墙或改单膝跪姿固定身体，并换更轻的带子"}
+    - signal: {en: "Lower back rounds or arches to finish the row", zh: "为完成划船下背弓起或过度前凹"}
+      action: {en: "Shorten the range and keep the torso still, going lighter if needed", zh: "缩小行程并保持躯干静止，必要时减轻阻力"}
+  constraints: []
+  media:
+    kind: video
+    url: "https://www.youtube.com/results?search_query=resistance+band+row+anchored+form"
+    label: {en: "Search: form demos", zh: "搜索：动作示范"}
+  rest_sec: 90
+
+- id: db_hip_thrust
+  batch: home-1
+  source: authored
+  environments: [home_dumbbell]
+  equipment: [dumbbell, chair]
+  slot: compound
+  tags: [hinge, loaded, lumbar_stress]
+  muscles:
+    primary: [glutes]
+    secondary: [hamstrings, core]
+  name: {en: "Dumbbell Hip Thrust (Chair-Supported)", zh: "哑铃臀推（肩部靠椅）"}
+  one_liner: {en: "Rest your shoulder blades on a sturdy chair seat and drive your hips up with a dumbbell across your hips.", zh: "肩胛骨靠在稳固的椅子座面上，哑铃压在髋部，向上顶髋。"}
+  how_to:
+    en:
+      - "Sit on the floor with your upper back against the edge of a sturdy chair seat."
+      - "Place a dumbbell across your hip crease, holding it steady with both hands."
+      - "Plant your feet flat, knees bent, and drive your hips straight up."
+      - "Squeeze your glutes at the top without arching your lower back further."
+      - "Lower with control until your hips are just short of the floor, then repeat."
+    zh:
+      - "坐在地上，上背部靠在稳固椅子座面的边缘。"
+      - "把哑铃横放在髋部褶皱处，双手扶稳。"
+      - "双脚踩实地面，屈膝，向上直线顶髋。"
+      - "顶点收紧臀部，不要让下背进一步弓起。"
+      - "缓慢下放到臀部接近地面但不触地，重复动作。"
+  cues_good:
+    en:
+      - "Ribs stay down and in line with your hips at the top, no over-arch."
+      - "Weight stays through your heels, not your toes."
+    zh:
+      - "顶点肋骨与髋保持一线，不过度后仰。"
+      - "重心落在脚跟而不是脚尖。"
+  red_flags:
+    - signal: {en: "Lower back arches hard at the top instead of the glutes finishing the rep", zh: "顶点靠下背过度后仰而不是臀部收紧完成动作"}
+      action: {en: "Stop just short of full extension and tuck the hips slightly", zh: "顶点提前停住不完全伸展，并把髋部略微内收"}
+    - signal: {en: "The chair slides or tips as you drive up", zh: "顶髋时椅子滑动或倾斜"}
+      action: {en: "Brace it against a wall or swap to a stable, heavy chair before adding load", zh: "把椅子顶到墙边固定，或换更重更稳的椅子再加重"}
+  constraints: [lumbar.neutral_spine]
+  media:
+    kind: video
+    url: "https://www.youtube.com/results?search_query=dumbbell+hip+thrust+chair+form"
+    label: {en: "Search: form demos", zh: "搜索：动作示范"}
+  rest_sec: 120
+
+- id: db_renegade_row
+  batch: home-1
+  source: authored
+  environments: [home_dumbbell]
+  equipment: [dumbbell]
+  slot: compound
+  tags: [pull, loaded, shoulder_stress, lumbar_stress]
+  muscles:
+    primary: [back, core]
+    secondary: [lats, triceps]
+  name: {en: "Dumbbell Renegade Row", zh: "哑铃平板支撑划船"}
+  one_liner: {en: "Hold a plank on two dumbbells and row one at a time without letting your hips twist.", zh: "双手撑住哑铃保持平板支撑，交替划船，髋部不随之转动。"}
+  how_to:
+    en:
+      - "Set up in a plank with one hand gripping each dumbbell, feet wide for a stable base."
+      - "Brace your core and keep your hips square to the floor."
+      - "Row one dumbbell up to your ribs, keeping the elbow close to your body."
+      - "Lower it back down with control and plant it before rowing the other side."
+      - "Alternate sides for the set without letting the hips rock."
+    zh:
+      - "双手各撑住一只哑铃摆出平板支撑姿势，双脚分开加宽底面积。"
+      - "核心收紧，髋部保持正对地面。"
+      - "一侧手把哑铃划向肋部，肘部贴近身体。"
+      - "缓慢放回地面撑稳，再换另一侧划船。"
+      - "两侧交替完成这组，全程髋部不要晃动。"
+  cues_good:
+    en:
+      - "Hips stay level and square the whole set."
+      - "Supporting arm stays locked, not caving at the elbow."
+    zh:
+      - "全程髋部保持水平、不转动。"
+      - "支撑臂保持稳定伸直，肘部不塌陷。"
+  red_flags:
+    - signal: {en: "Hips rotate or sag toward the floor as you row", zh: "划船时髋部旋转或塌向地面"}
+      action: {en: "Widen your foot stance and drop the weight until the hips stay square", zh: "加宽双脚站距并减重，直到髋部保持不转动"}
+    - signal: {en: "Shoulder pinches in the supporting arm", zh: "支撑臂的肩部出现夹挤感"}
+      action: {en: "Switch to a wider dumbbell base or hex dumbbells, or drop to your knees to unload the plank", zh: "换底面更宽或六角哑铃，或改用跪姿降低平板支撑难度"}
+  constraints: [shoulder.moderate_rom, lumbar.neutral_spine]
+  media:
+    kind: video
+    url: "https://www.youtube.com/results?search_query=dumbbell+renegade+row+form"
+    label: {en: "Search: form demos", zh: "搜索：动作示范"}
+  rest_sec: 135

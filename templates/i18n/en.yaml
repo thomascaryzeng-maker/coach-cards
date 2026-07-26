@@ -1,0 +1,43 @@
+# UI strings for the generated page. Exercise content comes from the library;
+# this file is only the furniture around it.
+#
+# {big} and {small} in log_due are filled with the unit-appropriate increments
+# (see UNIT_STEPS in scripts/build.py) so the advice matches the buttons.
+title: "Training cards"
+
+wake_off: "Keep screen on: off"
+wake_on: "Keep screen on: on"
+wake_unsupported: "This browser can't keep the screen on"
+theme: "Dark / light"
+export: "Export log"
+export_empty: "Nothing logged yet"
+
+timer_stop: "Stop"
+timer_running: "rest"
+timer_done: "Rest is over - next set."
+timer_button: "Rest {sec}s"
+
+log_save: "Log it"
+log_full: "All sets completed"
+log_full_mark: "done"
+log_empty: "No entries yet. \"Completed\" means every set hit the top of the rep
+  range without form breaking down. Two of those at the same weight and the page
+  tells you to add load."
+log_due: "Two full sessions at this weight - add load next time ({small}-{big}{unit})."
+
+tier_40: "40min floor"
+tier_60: "60min baseline"
+tier_90: "90min full"
+tier_aria: "Session length"
+tier_badge: "{tier}min"
+
+how_summary: "How to do it / what good feels like"
+cues_title: "Signs it's working"
+media_video: "Watch: form demos"
+media_gif: "Show animation"
+
+limits_title: "Your limits - these apply every session."
+foot_disclaimer: "General fitness information, not medical advice. A card can't
+  see you move: if something hurts, stop the set and get it looked at."
+attribution_gif: "Animations © Gym visual - gymvisual.com (used with attribution)"
+built: "Built"

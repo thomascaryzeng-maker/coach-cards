@@ -1,0 +1,230 @@
+# Injury tag -> what to avoid, what to use instead, what to keep in mind.
+#
+# This file is the only place injury logic lives. The plan never invents its own
+# advice: it reads `exclude_*`, applies `replace`, and the page renders `limits`
+# automatically. scripts/lint.py fails any plan that contains an excluded
+# exercise, so this is enforcement, not guidance.
+#
+# Scope: which exercises to avoid, swap or limit. Nothing here diagnoses,
+# treats, or predicts a recovery. Anything acute or undiagnosed goes to a
+# clinician via the red-line screen instead of into this file.
+
+- tag: shoulder_impingement
+  label:
+    en: Shoulder impingement / pinching overhead
+    zh: 肩峰撞击 / 过顶时夹挤
+  exclude_tags: [behind_neck]
+  exclude_ids: [weighted_dip, pike_push_up]
+  replace:
+    weighted_dip: cable_triceps_pushdown
+    pike_push_up: seated_dumbbell_shoulder_press_neutral_grip
+  watch_tags: [shoulder_stress, overhead]
+  require_constraints: ["shoulder."]
+  limits:
+    - en: Work in the range that stays quiet. Pinching means shorten the range
+        or drop the load before the next set.
+      zh: 只在不吵的幅度里做。出现夹挤，下一组先缩小幅度或减重。
+    - en: Do not bottom out presses, and keep the shoulder blades set rather than
+        shrugging to finish a rep.
+      zh: 推类不要放到底，靠耸肩才推得动就该结束这组。
+
+- tag: shoulder_postop
+  label:
+    en: Shoulder post-surgery (cleared to train)
+    zh: 肩部术后（已获准训练）
+  exclude_tags: [overhead, behind_neck]
+  exclude_ids: [weighted_dip]
+  replace:
+    seated_dumbbell_shoulder_press_neutral_grip: dumbbell_lateral_raise
+    db_chair_shoulder_press: db_lateral_raise_home
+    db_overhead_triceps_extension: cable_triceps_pushdown
+    pull_up: lat_pulldown_neutral_grip
+    chin_up: chest_supported_dumbbell_row
+    pike_push_up: incline_push_up
+    weighted_dip: push_up
+    band_shoulder_pass_through: band_pull_apart
+  watch_tags: [shoulder_stress]
+  require_constraints: ["shoulder."]
+  limits:
+    - en: Nothing overhead with a barbell, and nothing behind the neck. Dumbbells
+        and neutral grips let the shoulder find its own path.
+      zh: 不做杠铃过顶，不做颈后动作。哑铃和中立握能让肩自己找路径。
+    - en: Stay in the comfortable range and stop short of the deepest position on
+        every press.
+      zh: 留在舒适幅度内，所有推类都不放到最低点。
+  see_clinician_if:
+    en: Your surgeon or physio gave you range or load restrictions - follow those
+      over anything here, and bring them into the plan.
+    zh: 医生或康复师给过幅度或负荷限制，一律以他们的为准，并把限制告诉方案。
+
+- tag: lower_back_disc
+  label:
+    en: Lower back - disc-related history
+    zh: 下背 · 椎间盘相关病史
+  exclude_tags: [lumbar_flexion_loaded]
+  exclude_ids: [romanian_deadlift_barbell, barbell_row, barbell_back_squat,
+                back_extension_45_degree]
+  replace:
+    romanian_deadlift_barbell: db_hip_thrust
+    barbell_row: chest_supported_dumbbell_row
+    barbell_back_squat: leg_press
+    back_extension_45_degree: bird_dog
+    cat_camel: dead_bug
+  watch_tags: [lumbar_stress]
+  require_constraints: ["lumbar."]
+  limits:
+    - en: No loaded, repeated or end-range forward bending. Mid-range pain-free
+        movement is welcome and worth doing.
+      zh: 不做负重、反复或到末端的前屈。中段幅度、无痛的活动反而该做。
+    - en: Hinge from the hips with the back neutral. If it rounds to finish a rep,
+        the set is over.
+      zh: 用髋铰链、腰保持中立。为了完成动作而弓腰，这组就该结束。
+  see_clinician_if:
+    en: Pain travels down a leg, or you get numbness, tingling or weakness in the
+      foot - stop and get assessed rather than adjusting the plan.
+    zh: 疼痛沿腿放射，或出现足部麻木、刺痛、无力，停下去做检查，不要靠调整方案解决。
+
+- tag: lower_back_strain
+  label:
+    en: Lower back - muscular strain history
+    zh: 下背 · 肌肉拉伤史
+  exclude_ids: [romanian_deadlift_barbell, barbell_row]
+  replace:
+    romanian_deadlift_barbell: dumbbell_romanian_deadlift
+    barbell_row: chest_supported_dumbbell_row
+  watch_tags: [lumbar_stress]
+  require_constraints: ["lumbar."]
+  limits:
+    - en: Hips lead every hinge, row and rotation. The lower back follows; it
+        never starts the movement.
+      zh: 髋铰链、划船、旋转都由髋发起。腰是跟随，不是发起者。
+    - en: Build rotation range from small to large, never opening a session at
+        full twist.
+      zh: 旋转幅度由小到大，开场不做全幅扭转。
+
+- tag: knee_patellofemoral
+  label:
+    en: Knee - pain at the front / around the kneecap
+    zh: 膝 · 膝前 / 髌骨周围疼痛
+  exclude_tags: [deep_knee_flexion]
+  exclude_ids: [leg_extension, wall_sit]
+  replace:
+    barbell_back_squat: db_goblet_squat
+    goblet_squat: db_goblet_squat
+    leg_press: db_hip_thrust
+    bodyweight_squat: single_leg_glute_bridge
+    walking_lunge_dumbbell: db_romanian_deadlift
+    bulgarian_split_squat: db_split_squat
+    reverse_lunge: single_leg_glute_bridge
+    leg_extension: seated_leg_curl
+    wall_sit: single_leg_glute_bridge
+  watch_tags: [knee_stress]
+  require_constraints: ["knee."]
+  limits:
+    - en: Only the depth that stays pain-free, then add depth over weeks rather
+        than in one session.
+      zh: 只做到不痛的深度，用几周慢慢加深，不要一次加到位。
+    - en: Front-of-knee ache during or the morning after means less depth or less
+        load next time, not more warming up.
+      zh: 训练中或第二天早上膝前酸痛，下次减深度或减重量，而不是多热身几分钟。
+
+- tag: knee_acl_post
+  label:
+    en: Knee - post ACL reconstruction (cleared to train)
+    zh: 膝 · 前交叉韧带重建术后（已获准训练）
+  exclude_tags: [deep_knee_flexion]
+  exclude_ids: [leg_extension, nordic_hamstring_curl]
+  replace:
+    leg_extension: seated_leg_curl
+    nordic_hamstring_curl: seated_leg_curl
+    barbell_back_squat: db_goblet_squat
+    goblet_squat: db_goblet_squat
+    leg_press: db_goblet_squat
+    bodyweight_squat: db_goblet_squat
+  watch_tags: [knee_stress]
+  require_constraints: ["knee."]
+  limits:
+    - en: Both legs work, and the operated side sets the load. If it cannot match
+        the other side's depth, that is the depth for both.
+      zh: 两条腿都练，重量由术侧决定。术侧到不了另一侧的深度，就两侧都用这个深度。
+    - en: Keep the knee tracking over the foot. Collapsing inward means the load
+        is winning - drop it.
+      zh: 膝盖跟着脚尖走。内扣说明重量赢了，减重。
+  see_clinician_if:
+    en: Your surgeon or physio set phase restrictions - those come first, and the
+      plan is built inside them.
+    zh: 医生或康复师给了分阶段限制，以他们的为准，方案在这些限制内搭。
+
+- tag: wrist_pain
+  label:
+    en: Wrist pain under load
+    zh: 手腕负重时疼痛
+  exclude_tags: [wrist_extension_loaded]
+  exclude_ids: []
+  replace:
+    push_up: db_floor_press
+    incline_push_up: db_floor_press
+    pike_push_up: db_chair_shoulder_press
+    scapular_pushup: band_pull_apart
+  watch_tags: [wrist_extension_loaded]
+  require_constraints: ["wrist."]
+  limits:
+    - en: Keep a straight line from forearm to knuckles. Anything that bends the
+        loaded wrist back gets swapped for dumbbells or a neutral grip.
+      zh: 前臂到指关节保持一条直线。任何让负重手腕后折的动作，都换成哑铃或中立握。
+
+- tag: elbow_tendinopathy
+  label:
+    en: Elbow - tennis or golfer's elbow
+    zh: 肘 · 网球肘 / 高尔夫球肘
+  exclude_ids: [chin_up, weighted_dip]
+  replace:
+    chin_up: lat_pulldown_neutral_grip
+    weighted_dip: cable_triceps_pushdown
+    dumbbell_biceps_curl: db_hammer_curl
+  watch_tags: [elbow_stress]
+  require_constraints: ["elbow."]
+  limits:
+    - en: Add load in the smallest increment available and stay at each weight
+        longer than feels necessary - tendons adapt on a slower clock than muscle.
+      zh: 用最小档加重，每个重量多停留几次训练。肌腱适应的速度比肌肉慢。
+    - en: Slow lowering is usually better tolerated than heavy lifting. If gripping
+        hurts, use straps before you drop the exercise.
+      zh: 慢速下放通常比大重量更能耐受。握把时疼，先用助力带，再考虑换动作。
+
+- tag: neck_strain
+  label:
+    en: Neck - strain or stiffness history
+    zh: 颈 · 拉伤或僵硬史
+  exclude_ids: [barbell_back_squat]
+  replace:
+    barbell_back_squat: db_goblet_squat
+  watch_tags: [neck_stress]
+  require_constraints: ["neck."]
+  limits:
+    - en: Nothing rests a loaded bar across the neck, and nothing forces neck
+        range at the end of a stretch.
+      zh: 不把负重杠铃压在颈上，拉伸到末端也不用手加力硬拉。
+    - en: On planks and floor work, keep the head in line with the spine rather
+        than craning to look forward.
+      zh: 平板支撑和地面动作，头跟脊柱保持一条线，不要抬头往前看。
+
+- tag: hip_impingement
+  label:
+    en: Hip - pinching at the front on deep flexion
+    zh: 髋 · 深屈时髋前夹挤
+  exclude_tags: [hip_flexion_deep]
+  exclude_ids: []
+  replace:
+    bulgarian_split_squat: db_split_squat
+    worlds_greatest_stretch: hip_flexor_stretch_half_kneeling
+    leg_swings: glute_bridge_warmup
+  watch_tags: [hip_flexion_deep]
+  require_constraints: ["hip."]
+  limits:
+    - en: Stop just above the point where the front of the hip pinches, and widen
+        the stance or turn the toes out slightly.
+      zh: 停在髋前夹住的那个点之上，把站距加宽、脚尖略外展。
+    - en: The pinch is a mechanical limit. Grinding through it makes it angrier,
+        it does not stretch it out.
+      zh: 那是结构性限制，硬撞只会更烦，撞不开。

@@ -1,0 +1,34 @@
+# Worked example 1: a gym trainee planning around a shoulder that pinches
+# overhead. Three days, an hour each, chest and back are the priority.
+schema_version: 1
+locale: en
+units: kg
+goals:
+  - hypertrophy
+  - general_health
+priority_muscles: [chest, back]
+experience: intermediate
+frequency: 3
+session_minutes: 60
+environment: gym
+equipment:
+  - barbell
+  - rack
+  - adjustable_bench
+  - dumbbells_to_40kg
+  - cable_station
+  - leverage_machines
+injuries:
+  - tag: shoulder_impingement
+    side: right
+    note: "pinches on overhead pressing and at the bottom of dips; fine below shoulder height"
+    cleared_by_clinician: true
+dislikes: [barbell_back_squat]
+preferences:
+  machine_vs_free: no_strong_preference
+red_line_screen:
+  chest_pain: false
+  dizziness: false
+  acute_injury: false
+  night_pain: false
+  clinician_restriction: false

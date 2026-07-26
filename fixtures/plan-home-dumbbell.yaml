@@ -1,0 +1,39 @@
+# 对照样例 2 —— 由 fixtures/profile-home-dumbbell.yaml 生成。
+#
+# 一周只有两次，所以两次都是全身：每个直接练的肌群都必须出现两次，
+# 否则一周只练一次的肌群等于没练。40 档是真能独立成课的版本，不是残缺版。
+schema_version: 1
+profile: fixtures/profile-home-dumbbell.yaml
+locale: zh
+units: kg
+split: AB
+
+sessions:
+  - id: day_a
+    name: "A 日 · 推 + 拉 + 蹲"
+    subtitle: "胸、背、腿前侧"
+    hard_stop:
+      60: "第 50 分钟直接跳到平板支撑，不管做到哪"
+      90: "第 78 分钟直接跳到平板支撑"
+    items:
+      - {ref: glute_bridge_warmup, tier: 40, slot: warmup, sets: 2, reps: "12", rest_sec: 30}
+      - {ref: db_floor_press, tier: 40, slot: main, sets: 4, reps: "8-10", rest_sec: 150, rir: "留 1-2 次"}
+      - {ref: db_single_arm_row, tier: 40, slot: compound, sets: 4, reps: "10 每侧", rest_sec: 120}
+      - {ref: db_goblet_squat, tier: 60, slot: compound, sets: 3, reps: "10", rest_sec: 150}
+      - {ref: db_romanian_deadlift, tier: 90, slot: compound, sets: 3, reps: "8-10", rest_sec: 150}
+      - {ref: front_plank, tier: 40, slot: core, sets: 3, reps: "40 秒", rest_sec: 45}
+
+  - id: day_b
+    name: "B 日 · 单腿 + 拉 + 臀"
+    subtitle: "腿、背、臀"
+    hard_stop:
+      60: "第 50 分钟直接跳到手提箱行走"
+      90: "第 78 分钟直接跳到手提箱行走"
+    items:
+      - {ref: band_pull_apart, tier: 40, slot: warmup, sets: 2, reps: "15", rest_sec: 45}
+      - {ref: db_split_squat, tier: 40, slot: main, sets: 4, reps: "8 每侧", rest_sec: 150}
+      - {ref: push_up, tier: 60, slot: main, sets: 3, reps: "做到还能留 2 次", rest_sec: 90}
+      - {ref: band_row, tier: 40, slot: compound, sets: 4, reps: "12", rest_sec: 120}
+      - {ref: db_hip_thrust, tier: 60, slot: compound, sets: 3, reps: "12", rest_sec: 120}
+      - {ref: db_hammer_curl, tier: 90, slot: isolation, sets: 3, reps: "10", rest_sec: 75}
+      - {ref: db_suitcase_carry, tier: 40, slot: core, sets: 3, reps: "30 秒 每侧", rest_sec: 60}

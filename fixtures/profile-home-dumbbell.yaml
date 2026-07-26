@@ -1,0 +1,27 @@
+# 对照样例 2：家里一对可调哑铃 + 一条弹力带 + 一把椅子，一周两练、每次 45 分钟。
+# 无伤病。这份样例同时验证中文生成路径。
+schema_version: 1
+locale: zh
+units: kg
+goals:
+  - general_health
+  - hypertrophy
+priority_muscles: [glutes]
+experience: novice
+frequency: 2
+session_minutes: 45
+environment: home_dumbbell
+equipment:
+  - adjustable_dumbbells_to_24kg
+  - resistance_band
+  - chair
+injuries: []
+dislikes: []
+preferences:
+  machine_vs_free: free_weights_only
+red_line_screen:
+  chest_pain: false
+  dizziness: false
+  acute_injury: false
+  night_pain: false
+  clinician_restriction: false
