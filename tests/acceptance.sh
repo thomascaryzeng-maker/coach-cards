@@ -36,7 +36,10 @@ if [ -n "$MEDIA" ]; then fail "media assets present:"; echo "$MEDIA"; else ok "n
 echo "== Gate 2: no personal content leaked from the reference implementation =="
 # Strings from the private version this was rebuilt from. None may appear
 # anywhere. (This script excludes itself - it has to name them to look for them.)
-LEAK_RE='右肩|锚钉|录一段|发我|thomascaryzeng|claude-code/personal|健身网球'
+# Injury details, coach-to-me phrasing, the private workspace path, and a real
+# email address. The owner's GitHub handle is NOT on this list: it is in the
+# repo's own clone URL by definition.
+LEAK_RE='右肩|锚钉|录一段|发我|@gmail\.com|claude-code/personal|健身网球'
 LEAK=$(grep -rnE "$LEAK_RE" --exclude-dir=.git --exclude-dir=build \
        --exclude=acceptance.sh . 2>/dev/null)
 if [ -n "$LEAK" ]; then fail "personal strings found:"; echo "$LEAK"; else ok "no personal strings"; fi

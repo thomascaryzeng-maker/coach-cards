@@ -21,10 +21,43 @@ No account, no server, no app. The page is one HTML file that works offline.
   weight twice in a row. Stored in your browser, exportable as JSON, never
   uploaded.
 
+## What a card looks like
+
+```
+┌────────────────────────────────────────────────┐
+│ 2  Barbell Bench Press                  40min  │
+│                                                │
+│ 4 x 6-8 · 60kg    [ Rest 180s ]                │
+│ Flat-back press that builds raw pushing        │
+│ strength across the whole chest.               │
+│                                                │
+│ ✕ Elbows flare past 90° and the bar drifts     │
+│   toward your face → narrow your grip half an  │
+│   inch and drop one plate                      │
+│ ✕ Front-of-shoulder pinch near your chest      │
+│   → stop an inch above your usual bottom       │
+│     depth for the next two sessions            │
+│ ⚠ Do not bottom out presses; keep the blades   │
+│   set rather than shrugging to finish a rep    │
+│                                                │
+│ [ Watch: form demos ]                          │
+│ ─────────────────────────────────────────────  │
+│ 07-20 · 60kg done   07-23 · 60kg done          │
+│ 📈 Two full sessions at this weight - add load │
+│    next time (1-2.5kg).                        │
+│ [−2.5] [−1] [ 60 ] [+1] [+2.5] □ all sets  Log │
+│ ▸ How to do it / what good feels like          │
+└────────────────────────────────────────────────┘
+```
+
+The warning line is not boilerplate: it is there because this user's profile
+says their shoulder pinches overhead, and it renders on every pressing card
+automatically.
+
 ## Install
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/coach-cards.git ~/.claude/skills/coach-cards
+git clone https://github.com/thomascaryzeng-maker/coach-cards.git ~/.claude/skills/coach-cards
 ```
 
 Requires Python 3.9+ and PyYAML (`pip3 install pyyaml`; macOS system Python has
